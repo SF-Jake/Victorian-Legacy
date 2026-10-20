@@ -781,10 +781,7 @@ province_event = {
 		controlled_by = THIS
 		owned_by = THIS
 		is_colonial = no
-		OR = {
-			is_coastal = yes
-			any_neighbor_province = { is_core = THIS }
-		}
+		any_neighbor_province = { is_core = THIS }
 		OR = {
 			is_primary_culture = yes
 			is_accepted_culture = yes
