@@ -624,9 +624,9 @@ political_decisions = {
 		effect = {
 			money = -250000
 			prestige = 25
-			3299 = { secede_province = THIS }
-			3299 = { remove_core = JAN }
-			add_core = 3299
+			3261 = { secede_province = THIS }
+			3261 = { remove_core = JAN }
+			add_core = 3261
 			set_country_flag = albanian_bridge
 		}
 	}
