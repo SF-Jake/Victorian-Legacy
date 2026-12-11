@@ -111390,26 +111390,21 @@
 } # Western Baltic Sea
 
 2708 = {
-    unit = {
-        x = 3106.000000
-        y = 1811.000000
-    }
-
     text_position = {
-        x = 3106.300049
-        y = 1811.699951
+        x = 3099.016667
+        y = 1808.566667
     }
 
     text_rotation = 0.436332
     text_scale = 3.099999
+    unit = {
+        x = 3097.803333
+        y = 1814.785000
+    }
+
 } # Gulf of Riga
 
 2709 = {
-    unit = {
-        x = 3134.000000
-        y = 1791.000000
-    }
-
     text_position = {
         x = 3134.899902
         y = 1791.800049
@@ -111417,35 +111412,40 @@
 
     text_rotation = 0.785397
     text_scale = 3.099999
+    unit = {
+        x = 3134.000000
+        y = 1791.000000
+    }
+
 } # Southern Baltic Sea
 
 2710 = {
-    unit = {
-        x = 3079.000000
-        y = 1745.000000
-    }
-
     text_position = {
-        x = 3079.699951
-        y = 1745.599976
+        x = 3063.375000
+        y = 1742.750000
     }
 
     text_scale = 3.099999
+    unit = {
+        x = 3050.375000
+        y = 1736.750000
+    }
+
 } # �resund
 
 2711 = {
-    unit = {
-        x = 2987.000000
-        y = 1768.000000
-    }
-
     text_position = {
-        x = 2987.300049
-        y = 1768.199951
+        x = 2986.718333
+        y = 1762.820000
     }
 
     text_rotation = 0.000001
     text_scale = 3.099999
+    unit = {
+        x = 2987.430000
+        y = 1770.851667
+    }
+
 } # Kattegat
 
 2712 = {
@@ -112006,46 +112006,46 @@
 } # Gulf of Cadiz
 
 2745 = {
-    unit = {
-        x = 2634.000000
-        y = 1378.000000
-    }
-
     text_position = {
         x = 2634.000000
         y = 1378.000000
     }
 
     text_scale = 5.099998
+    unit = {
+        x = 2634.000000
+        y = 1378.000000
+    }
+
 } # Straits of Gibraltar
 
 2746 = {
-    unit = {
-        x = 2695.000000
-        y = 1353.000000
-    }
-
     text_position = {
-        x = 2695.199951
-        y = 1353.800049
+        x = 2712.800000
+        y = 1359.200000
     }
 
-    text_rotation = 6.283185
-    text_scale = 2.400000
+    text_rotation = 0.434508
+    text_scale = 1.050000
+    unit = {
+        x = 2727.650000
+        y = 1361.000000
+    }
+
 } # Gulf of Almer�}
 
 2747 = {
-    unit = {
-        x = 2778.000000
-        y = 1362.000000
-    }
-
     text_position = {
         x = 2778.000000
         y = 1362.099976
     }
 
     text_scale = 4.299998
+    unit = {
+        x = 2778.000000
+        y = 1362.000000
+    }
+
 } # Gulf of Valencia
 
 2748 = {
@@ -112552,11 +112552,6 @@
 } # Gulf of Suez
 
 2781 = {
-    unit = {
-        x = 3363.000000
-        y = 1171.000000
-    }
-
     text_position = {
         x = 3363.899902
         y = 1171.199951
@@ -112564,54 +112559,28 @@
 
     text_rotation = 5.323253
     text_scale = 4.699998
-    spawn_railway_track = {
-        {
-            x = 0.000000
-            y = 0.000000
-        }
-
-        {
-            x = 0.000000
-            y = 0.000000
-        }
-
-        {
-            x = 3416.000000
-            y = 1136.000000
-        }
-
+    unit = {
+        x = 3363.000000
+        y = 1171.000000
     }
 
 } # Red Sea
 
 2782 = {
-    unit = {
-        x = 3440.000000
-        y = 1035.000000
-    }
-
     text_position = {
         x = 3440.000000
         y = 1035.000000
     }
 
     text_scale = 4.999998
-    spawn_railway_track = {
-        {
-            x = 3447.000000
-            y = 1075.000000
-        }
-
+    unit = {
+        x = 3440.000000
+        y = 1035.000000
     }
 
-} # Straits of Obokk
+} # Golf of Aden
 
 2783 = {
-    unit = {
-        x = 3528.000000
-        y = 950.000000
-    }
-
     text_position = {
         x = 3528.100098
         y = 950.400024
@@ -112619,6 +112588,11 @@
 
     text_rotation = 0.261799
     text_scale = 4.799998
+    unit = {
+        x = 3528.000000
+        y = 950.000000
+    }
+
 } # Bal el Mandeb
 
 2784 = {
@@ -112665,26 +112639,21 @@
 } # Straits of Hormuz
 
 2787 = {
-    unit = {
-        x = 3722.000000
-        y = 1155.000000
-    }
-
     text_position = {
-        x = 3722.800049
-        y = 1155.400024
+        x = 3692.840000
+        y = 1183.053333
     }
 
-    text_rotation = 5.759586
+    text_rotation = 5.054739
     text_scale = 3.999998
+    unit = {
+        x = 3681.640000
+        y = 1193.293333
+    }
+
 } # Persian Gulf
 
 2788 = {
-    unit = {
-        x = 3607.000000
-        y = 1198.000000
-    }
-
     text_position = {
         x = 3607.000000
         y = 1198.000000
@@ -112692,20 +112661,26 @@
 
     text_rotation = 5.497786
     text_scale = 6.099997
+    unit = {
+        x = 3607.000000
+        y = 1198.000000
+    }
+
 } # Gulf of Indus
 
 2789 = {
-    unit = {
-        x = 3811.000000
-        y = 1136.000000
-    }
-
     text_position = {
-        x = 3811.000000
-        y = 1136.000000
+        x = 3779.345000
+        y = 1147.461667
     }
 
+    text_rotation = 6.024842
     text_scale = 5.199997
+    unit = {
+        x = 3782.711667
+        y = 1140.896667
+    }
+
 } # Gulf of Gujarat
 
 2790 = {
@@ -114574,17 +114549,17 @@
 } # Coast of Morocco
 
 2925 = {
-    unit = {
-        x = 2628.000000
-        y = 1318.000000
-    }
-
     text_position = {
         x = 2628.000000
         y = 1318.000000
     }
 
     text_scale = 4.699998
+    unit = {
+        x = 2628.000000
+        y = 1318.000000
+    }
+
 } # Jan Mayen Sea
 
 2926 = {
@@ -119088,19 +119063,6 @@
 
 } # Po River
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 3262 = {
     text_rotation = 25.772319
     text_scale = 2.500000
@@ -119126,13 +119088,6 @@
 
 } # Tigris and Euphrates Rivers
 
-
-
-
-
-
-
-
 3263 = {
     text_position = {
         x = 4512.000000
@@ -119149,8 +119104,6 @@
     }
 
 } # Liao River
-
-
 
 3264 = {
     building_position = {
@@ -119172,15 +119125,6 @@
     }
 
 } # Amnok and Duman River
-
-
-
-
-
-
-
-
-
 
 3265 = {
     text_position = {
@@ -119297,6 +119241,22 @@
 
     building_rotation = {
         naval_base = 3.121595
+    }
+
+}
+
+# x
+3267 = {
+    text_position = {
+        x = 3475.990000
+        y = 976.335000
+    }
+
+    text_rotation = 5.351878
+    text_scale = 1.550000
+    unit = {
+        x = 3470.845000
+        y = 980.745000
     }
 
 }

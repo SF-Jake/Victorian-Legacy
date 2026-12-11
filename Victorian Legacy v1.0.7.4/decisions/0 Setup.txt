@@ -296,7 +296,7 @@ political_decisions = {
 			220 = { add_province_modifier = { name = the_white_house duration = -1 } add_core = S04 }
 			860 = { add_province_modifier = { name = the_suleymaniye_mosque duration = -1 } add_core = S06 }
 			1655 = { add_province_modifier = { name = the_horyu_ji duration = -1 } add_core = S07 }
-			749 = { add_province_modifier = { name = the_colosseum duration = -1 } add_core = S08 }
+			749 = { add_province_modifier = { name = vatacan_city duration = -1 } add_core = S08 }
 			487 = { add_province_modifier = { name = the_royal_palace_of_madrid duration = -1 } add_core = S09 }
 			375 = { add_province_modifier = { name = the_royal_palace_of_amsterdam duration = -1 } add_core = S10 }
 			521 = { add_province_modifier = { name = the_belem_tower duration = -1 } add_core = S12 }
@@ -310,6 +310,17 @@ political_decisions = {
 			1852 = { add_province_modifier = { name = the_fasil_ghebbi duration = -1 } add_core = S21 }
 			1948 = { add_province_modifier = { name = the_palace_of_the_sultan duration = -1 } add_core = S22 }
 			1616 = { add_province_modifier = { name = the_forbidden_city duration = -1 } add_core = S23 }
+			enable_canal = 7
+			enable_canal = 8
+			enable_canal = 9
+			enable_canal = 10
+			enable_canal = 11
+			enable_canal = 12
+			enable_canal = 13
+			enable_canal = 14
+			enable_canal = 15
+			enable_canal = 16
+			enable_canal = 17
 		}
 	}
 }

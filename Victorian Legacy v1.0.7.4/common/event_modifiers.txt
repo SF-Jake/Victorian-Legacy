@@ -7,9 +7,9 @@ china_mobilization_nerf  = {
 	icon = 6
 }
 
-youre_kicked_mate = {
-	icon = 19
-}
+# youre_kicked_mate = {
+# 	icon = 19
+# }
 
 ### Rip from Zombie
 kinda_bad_badboy = {
@@ -2046,6 +2046,12 @@ colony_integration = {
 	icon = 7
 }
 
+danubian_italian_assimilation = {
+	assimilation_rate = 0.5
+	icon = 5
+}
+
+
 #Steal Statue Mechanic
 negotiating_statue_treaty = {
 	icon = 12
@@ -2059,7 +2065,7 @@ negotiating_unequal_statue_treaty = {
 
 the_saint_basil_cathedral = {
 	prestige = 0.1
-	education_efficiency_modifier = 0.05
+	education_efficiency_modifier = 0.15
 	icon = 5
 }
 
@@ -2105,9 +2111,9 @@ the_horyu_ji = {
 	icon = 5
 }
 
-the_colosseum = {
+vatacan_city = {
 	prestige = 0.1
-	education_efficiency_modifier = 0.05
+	education_efficiency_modifier = 0.15
 	icon = 5
 }
 
@@ -2149,7 +2155,7 @@ the_masjid_i_jameh_of_isfahan = {
 
 the_templo_mayoir = {
 	prestige = 0.1
-	education_efficiency_modifier = 0.05
+	education_efficiency_modifier = 0.15
 	icon = 5
 }
 
@@ -2197,7 +2203,7 @@ the_palace_of_the_sultan = {
 
 the_forbidden_city = {
 	prestige = 0.1
-	education_efficiency_modifier = 0.05
+	education_efficiency_modifier = 0.15
 	icon = 5
 }
 

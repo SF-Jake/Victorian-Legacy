@@ -67,20 +67,22 @@ political_decisions = {
 			NOT = { has_country_flag = danubian_federation_formed_2 }
 		}
 		allow = {
-			TUR_788 = { owned_by = THIS }
-			SER_794 = { owned_by = THIS }
-			AUS_781 = { owned_by = THIS }
-			MON_2582 = { owned_by = THIS }
+			AUS_729 = { owned_by = THIS }
+			AUS_726 = { owned_by = THIS }
+			PAP_741 = { owned_by = THIS }
+			TUS_744 = { owned_by = THIS }
+			ITA_753 = { owned_by = THIS }
+			PAP_752 = { owned_by = THIS }
 			revolution_n_counterrevolution = 1
 		}
 		effect = {
 			prestige = 25
-			add_accepted_culture = croat
-			add_accepted_culture = serb
-			TUR_788 = { add_core = THIS }
-			SER_794 = { add_core = THIS }
-			AUS_781 = { add_core = THIS }
-			MON_2582 = { add_core = THIS }
+			AUS_729 = { add_province_modifier = { name = danubian_italian_assimilation duration = -1 } }
+			AUS_726 = { add_province_modifier = { name = danubian_italian_assimilation duration = -1 } }
+			PAP_741 = { add_province_modifier = { name = danubian_italian_assimilation duration = -1 } }
+			TUS_744 = { add_province_modifier = { name = danubian_italian_assimilation duration = -1 } }
+			ITA_753 = { add_province_modifier = { name = danubian_italian_assimilation duration = -1 } }
+			PAP_752 = { add_province_modifier = { name = danubian_italian_assimilation duration = -1 } }
 			set_country_flag = danubian_federation_formed_2
 		}
 	}

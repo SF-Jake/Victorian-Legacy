@@ -486,3 +486,28 @@ country_event = {
 		government = absolute_monarchy
 	}
 }
+
+province_event = {
+	id = 60170
+	title = "Italians Assimilation Slows"
+	desc = ""
+	picture = "Unite"
+	
+	trigger = {
+		is_core = THIS
+		has_province_modifier = danubian_italian_assimilation
+	}
+
+	option = {
+		name = "Darn"
+		owner = {
+			any_owned = {
+				limit = { 
+					is_core = THIS 
+					has_province_modifier = danubian_italian_assimilation
+				}
+				remove_province_modifier = danubian_italian_assimilation
+			}
+		}
+	}
+}

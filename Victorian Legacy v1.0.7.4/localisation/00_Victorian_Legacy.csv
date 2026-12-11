@@ -8,9 +8,9 @@ commerce_row_completion3;Commerce Row Completion 2;;;;;;;;;x;;;;
 commerce_row_completion3_desc; ;;;;;;;;;x;;;;
 commerce_row_completion4;Commerce Row Completion 3;;;;;;;;;x;;;;
 commerce_row_completion4_desc; ;;;;;;;;;x;;;;
-commerce_row_completion5;Commerce Row Completion 4\nï¿½G-10% ï¿½WSupply Consumption;;;;;;;;;x;;;;
+commerce_row_completion5;Commerce Row Completion 4\n§G-10% §WSupply Consumption;;;;;;;;;x;;;;
 commerce_row_completion5_desc; ;;;;;;;;;x;;;;
-commerce_row_completion6;Commerce Row Completion 5\nï¿½G-50% ï¿½WPension Level;;;;;;;;;x;;;;
+commerce_row_completion6;Commerce Row Completion 5\n§G-50% §WPension Level;;;;;;;;;x;;;;
 commerce_row_completion6_desc; ;;;;;;;;;x;;;;
 commerce_row_completion7;Commerce Row Completion 6;;;;;;;;;x;;;;
 commerce_row_completion7_desc; ;;;;;;;;;x;;;;
@@ -19,7 +19,7 @@ culture_row_completion1;None;;;;;;;;;x;;;;
 culture_row_completion1_desc; ;;;;;;;;;x;;;;
 culture_row_completion2;Culture Row Completion 1;;;;;;;;;x;;;;
 culture_row_completion2_desc; ;;;;;;;;;x;;;;
-culture_row_completion3;Culture Row Completion 2 \nï¿½WMilitancy in Non-Colonial ï¿½G-0.05ï¿½W:;;;;;;;;;x;;;;
+culture_row_completion3;Culture Row Completion 2 \n§WMilitancy in Non-Colonial §G-0.05§W:;;;;;;;;;x;;;;
 culture_row_completion3_desc; ;;;;;;;;;x;;;;
 culture_row_completion4;Culture Row Completion 3;;;;;;;;;x;;;;
 culture_row_completion4_desc; ;;;;;;;;;x;;;;
@@ -42,7 +42,7 @@ industry_row_completion5;Industry Row Completion 4;;;;;;;;;x;;;;
 industry_row_completion5_desc; ;;;;;;;;;x;;;;
 industry_row_completion6;Industry Row Completion 5;;;;;;;;;x;;;;
 industry_row_completion6_desc; ;;;;;;;;;x;;;;
-industry_row_completion7;Industry Row Completion 6\nï¿½WPop Growth: ï¿½G+0.01%ï¿½W;;;;;;;;;x;;;;
+industry_row_completion7;Industry Row Completion 6\n§WPop Growth: §G+0.01%§W;;;;;;;;;x;;;;
 industry_row_completion7_desc; ;;;;;;;;;x;;;;
 row_completion_nav;Row Completion;;;;;;;;;x;;;;
 navy_row_completion1;None;;;;;;;;;x;;;;
@@ -64,7 +64,7 @@ army_row_completion1;None;;;;;;;;;x;;;;
 army_row_completion1_desc; ;;;;;;;;;x;;;;
 army_row_completion2;Army Row Completion 1;;;;;;;;;x;;;;
 army_row_completion2_desc; ;;;;;;;;;x;;;;
-army_row_completion3;Army Row Completion 2\nï¿½G+0.05 ï¿½WLeadership Points;;;;;;;;;x;;;;
+army_row_completion3;Army Row Completion 2\n§G+0.05 §WLeadership Points;;;;;;;;;x;;;;
 army_row_completion3_desc; ;;;;;;;;;x;;;;
 army_row_completion4;Army Row Completion 3;;;;;;;;;x;;;;
 army_row_completion4_desc; ;;;;;;;;;x;;;;
@@ -135,39 +135,39 @@ quantum_mechanics;Quantum Mechanics;;;;;;;;;;;;;;
 critical_theory;Critical Theory;;;;;;;;;;;;;;
 modern_sociology;Modern Sociology;;;;;;;;;;;;;;
 monetarism;Monetarism;;;;;;;;;;;;;;
-national_idea1;ï¿½GNational Idea;;;;;;;;;;;;;;
+national_idea1;§GNational Idea;;;;;;;;;;;;;;
 national_idea1_desc;This invention unlocks another national idea.;;;;;;;;;;;;;;
 national_idea1_invented;1 National Idea;;;;;;;;;;;;;;
-national_idea2;ï¿½GNational Idea;;;;;;;;;;;;;;
+national_idea2;§GNational Idea;;;;;;;;;;;;;;
 national_idea2_desc;This invention unlocks another national idea.;;;;;;;;;;;;;;
 national_idea2_invented;2 National Ideas;;;;;;;;;;;;;;
-national_idea3;ï¿½GNational Idea;;;;;;;;;;;;;;
+national_idea3;§GNational Idea;;;;;;;;;;;;;;
 national_idea3_desc;This invention unlocks another national idea.;;;;;;;;;;;;;;
 national_idea3_invented;3 National Ideas;;;;;;;;;;;;;;
-national_idea4;ï¿½GNational Idea;;;;;;;;;;;;;;
+national_idea4;§GNational Idea;;;;;;;;;;;;;;
 national_idea4_desc;This invention unlocks another national idea.;;;;;;;;;;;;;;
 national_idea4_invented;4 National Ideas;;;;;;;;;;;;;;
-national_idea5;ï¿½GNational Idea;;;;;;;;;;;;;;
+national_idea5;§GNational Idea;;;;;;;;;;;;;;
 national_idea5_desc;This invention unlocks another national idea.;;;;;;;;;;;;;;
 national_idea5_invented;5 National Ideas;;;;;;;;;;;;;;
-national_idea6;ï¿½GNational Idea;;;;;;;;;;;;;;
+national_idea6;§GNational Idea;;;;;;;;;;;;;;
 national_idea6_desc;This invention unlocks another national idea.;;;;;;;;;;;;;;
 national_idea6_invented;6 National Ideas;;;;;;;;;;;;;;
 army_morale_idea;Army Morale National Idea;;;;;;;;;;;;;;
 army_morale_idea_desc;This effect is additive, e.g. if your army morale is 200%, this will raise it to 250%.;;;;;;;;;;;;;;
 army_organisation_idea;Army Organisation National Idea;;;;;;;;;;;;;;
 army_organisation_idea_desc;This effect is multiplicative. The max organization of a land unit is (base organization of unit + army organization from techs) * (1 + land organization). An infantry brigade has a base organization of 30, so without any techs researched the max org it will have with this modifier is (30 + 0) * (1 + 0.2) = 36.;;;;;;;;;;;;;;
-military_supplies;Military Supplies National Idea\nï¿½WSupply Consumption ï¿½G-10%;;;;;;;;;;;;;;
+military_supplies;Military Supplies National Idea\n§WSupply Consumption §G-10%;;;;;;;;;;;;;;
 military_supplies_desc;This reduces supply consumption for all units by 10%.;;;;;;;;;;;;;;
 military_supplies_idea;Military Supplies National Idea;;;;;;;;;;;;;;
 military_supplies_idea_desc;This gives -15% Supply Consumption Bonus. For example, if the base supply consumption of your armies is increased to 200% from techs, this will lower it to 170%.;;;;;;;;;;;;;;
-military_hospitals_idea;Military Hospital Idea\nï¿½WMilitary Hospitals: ï¿½G+10%;;;;;;;;;;;;;;
+military_hospitals_idea;Military Hospital Idea\n§WMilitary Hospitals: §G+10%;;;;;;;;;;;;;;
 military_hospitals_idea_desc;This bonus reduces POP deaths from combat casualties to a rate of 1 to 0.208, down from a base rate of 1 to 0.25. POP deaths from combat casualties is calculated as SOLDIER_TO_POP_DAMAGE/(1 + military_hospital modifier). The base SOLDIER_TO_POP_DAMAGE in this mod is 0.25, so a military hospital modifier of 20% or 0.2, reduces POP deaths to 0.25/(1 + 0.2) = 0.208.;;;;;;;;;;;;;;
 military_hospitals_idea_invention;Military Hospitals National Idea;;;;;;;;;;;;;;
 military_hospitals_idea_invention_desc;This bonus reduces POP deaths from combat casualties to a rate of 1 to 0.208, down from a base rate of 1 to 0.25. POP deaths from combat casualties is calculated as SOLDIER_TO_POP_DAMAGE/(1 + military_hospital modifier). The base SOLDIER_TO_POP_DAMAGE in this mod is 0.25, so a military hospital modifier of 20% (0.2), reduces POP deaths to 0.25/(1 + 0.2) = 0.208.;;;;;;;;;;;;;;
 army_experience_idea;Army Experience National Idea;;;;;;;;;;;;;;
 army_experience_idea_desc;Each point of experience lowers the damage taken during combat at the same rate as one point of military tactics.;;;;;;;;;;;;;;
-reinforce_rate_idea;Reinforce Rate Idea\nï¿½WReinforcement: ï¿½G+10%;;;;;;;;;;;;;;
+reinforce_rate_idea;Reinforce Rate Idea\n§WReinforcement: §G+10%;;;;;;;;;;;;;;
 reinforce_rate_idea_desc;This bonus increases reinforce rate by +10%. No matter the reinforce rate however, your units' reinforce rate is multiplied by the amount of supplies they are getting, so if your armies aren't getting any supplies they won't reinforce even with a large reinforce rate bonus.;;;;;;;;;;;;;;
 reinforce_rate_idea_invention;Reinforce Rate Idea;;;;;;;;;;;;;;
 reinforce_rate_idea_invention_desc;Your units' reinforce rate is multiplied by the amount of supplies they are getting, so if your armies aren't getting any supplies they won't reinforce even with a large reinforce rate bonus.;;;;;;;;;;;;;;
@@ -175,7 +175,7 @@ leadership_idea;Leadership National Idea;;;;;;;;;;;;;;
 leadership_idea_desc;Increased Monthly Base Leadership.;;;;;;;;;;;;;;
 prestige_idea;Prestige National Idea;;;;;;;;;;;;;;
 prestige_idea_desc;Increased Monthly Base Prestige.;;;;;;;;;;;;;;
-navy_build_speed_idea;Navy Build Speed National Idea\nï¿½WNavies: Build Time ï¿½G-30%\nï¿½WLocal Ship Repair Speed: ï¿½G+50%;;;;;;;;;;;;;;
+navy_build_speed_idea;Navy Build Speed National Idea\n§WNavies: Build Time §G-30%\n§WLocal Ship Repair Speed: §G+50%;;;;;;;;;;;;;;
 navy_build_speed_idea_desc;Base build time of ships is reduced by 30% and repair is 50% faster. The base build time reduction stacks with base build time reductions from port levels and other techs.;;;;;;;;;;;;;;
 navy_build_speed_idea_modifier;Naval Build Speed National Idea;;;;;;;;;;;;;;
 navy_organisation_idea;Navy Organisation National Idea;;;;;;;;;;;;;;
@@ -202,25 +202,25 @@ research_and_development;Research & Development;;;;;;;;;;;;;;
 no_rnd;No R&D;;;;;;;;;;;;;;
 no_rnd_desc;The state does not fund any R&D;;;;;;;;;;;;;;
 rudimentary_rnd;Rudimentary R&D;;;;;;;;;;;;;;
-rudimentary_rnd_desc;ï¿½YThis level of reform requires at least 10% average literacy.ï¿½W\nThis gives ï¿½R+0.003ï¿½W Infamy Increase;;;;;;;;;;;;;;
+rudimentary_rnd_desc;§YThis level of reform requires at least 10% average literacy.§W\nThis gives §R+0.003§W Infamy Increase;;;;;;;;;;;;;;
 very_low_rnd;Very Low R&D;;;;;;;;;;;;;;
-very_low_rnd_desc;ï¿½YThis level of reform requires at least 20% average literacy.ï¿½W;;;;;;;;;;;;;;
+very_low_rnd_desc;§YThis level of reform requires at least 20% average literacy.§W;;;;;;;;;;;;;;
 low_rnd;Low R&D;;;;;;;;;;;;;;
-low_rnd_desc;ï¿½YThis level of reform requires at least 30% average literacy.ï¿½W;;;;;;;;;;;;;;
+low_rnd_desc;§YThis level of reform requires at least 30% average literacy.§W;;;;;;;;;;;;;;
 basic_rnd;Basic R&D;;;;;;;;;;;;;;
-basic_rnd_desc;ï¿½YThis level of reform requires at least 40% average literacy.ï¿½W;;;;;;;;;;;;;;
+basic_rnd_desc;§YThis level of reform requires at least 40% average literacy.§W;;;;;;;;;;;;;;
 moderate_rnd;Moderate R&D;;;;;;;;;;;;;;
-moderate_rnd_desc;ï¿½YThis level of reform requires at least 50% average literacy.ï¿½W;;;;;;;;;;;;;;
+moderate_rnd_desc;§YThis level of reform requires at least 50% average literacy.§W;;;;;;;;;;;;;;
 acceptable_rnd;Acceptable R&D;;;;;;;;;;;;;;
-acceptable_rnd_desc;ï¿½YThis level of reform requires at least 60% average literacy.ï¿½W;;;;;;;;;;;;;;
+acceptable_rnd_desc;§YThis level of reform requires at least 60% average literacy.§W;;;;;;;;;;;;;;
 good_rnd;Good R&D;;;;;;;;;;;;;;
-good_rnd_desc;ï¿½YThis level of reform requires at least 70% average literacy.ï¿½W;;;;;;;;;;;;;;
+good_rnd_desc;§YThis level of reform requires at least 70% average literacy.§W;;;;;;;;;;;;;;
 very_good_rnd;Very Good R&D;;;;;;;;;;;;;;
-very_good_rnd_desc;ï¿½YThis level of reform requires at least 80% average literacy.ï¿½W;;;;;;;;;;;;;;
+very_good_rnd_desc;§YThis level of reform requires at least 80% average literacy.§W;;;;;;;;;;;;;;
 advanced_rnd;Advanced R&D;;;;;;;;;;;;;;
-advanced_rnd_desc;ï¿½YThis level of reform requires at least 90% average literacy.ï¿½W;;;;;;;;;;;;;;
+advanced_rnd_desc;§YThis level of reform requires at least 90% average literacy.§W;;;;;;;;;;;;;;
 futuristic_rnd;Futuristic R&D;;;;;;;;;;;;;;
-futuristic_rnd_desc;ï¿½YThis level of reform requires at least 99% average literacy.ï¿½W;;;;;;;;;;;;;;
+futuristic_rnd_desc;§YThis level of reform requires at least 99% average literacy.§W;;;;;;;;;;;;;;
 military_industry;Military Industry;;;;;;;;;;;;;;x;;;;;;;;;;;;;;,,,,,
 military_industry_l;Military Industry;;;;;;;;;;;;;;;;;;;;;;;x;;;;;;;;;;;;;;,,,,,
 military_industry_desc; ;;;;;;;;;;;;;;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
@@ -250,67 +250,67 @@ compulsory_schools_desc;Free public education is available to all and attendance
 illuminati;Bankers;;;;;;;;;;;;;;;;;;;;;;;x
 zbankers;Bankers;;;;;;;;;;;;;;
 JAN_3246;World Bank;;;;;;;;;;;;;x
-warning_will_remove_other_depot;\nï¿½RWARNINGï¿½W Will remove previous depot modifier;;;;;;;;;;;;;;
-cost_500k;\nï¿½GCost to Build: 500kï¿½W;;;;;;;;;;;;;;
-broke_500k;\nï¿½RYou Don't have enough Funds: 500Kï¿½W;;;;;;;;;;;;;;
-tiny_lit_campaign;Gain ï¿½R1ï¿½W infamy;;;;;;;;;;;;;;
-small_lit_campaign;Gain ï¿½R2ï¿½W infamy;;;;;;;;;;;;;;
-medium_lit_campaign;Gain ï¿½R3ï¿½W infamy;;;;;;;;;;;;;;
-large_lit_campaign;Gain ï¿½R4ï¿½W infamy;;;;;;;;;;;;;;
-huge_lit_campaign;Gain ï¿½R5ï¿½W infamy;;;;;;;;;;;;;;
-tiny_lit_campaign_broke;ï¿½YNot Enough Infamy ï¿½W(ï¿½RClose to Sanctionsï¿½W);;;;;;;;;;;;;;
-small_lit_campaign_broke;ï¿½YNot Enough Infamy ï¿½W(ï¿½RClose to Sanctionsï¿½W);;;;;;;;;;;;;;
-medium_lit_campaign_broke;ï¿½YNot Enough Infamy ï¿½W(ï¿½RClose to Sanctionsï¿½W);;;;;;;;;;;;;;
-large_lit_campaign_broke;ï¿½YNot Enough Infamy ï¿½W(ï¿½RClose to Sanctionsï¿½W);;;;;;;;;;;;;;
-huge_lit_campaign_broke;ï¿½YNot Enough Infamy ï¿½W(ï¿½RClose to Sanctionsï¿½W);;;;;;;;;;;;;;
+warning_will_remove_other_depot;\n§RWARNING§W Will remove previous depot modifier;;;;;;;;;;;;;;
+cost_500k;\n§GCost to Build: 500k§W;;;;;;;;;;;;;;
+broke_500k;\n§RYou Don't have enough Funds: 500K§W;;;;;;;;;;;;;;
+tiny_lit_campaign;Gain §R1§W infamy;;;;;;;;;;;;;;
+small_lit_campaign;Gain §R2§W infamy;;;;;;;;;;;;;;
+medium_lit_campaign;Gain §R3§W infamy;;;;;;;;;;;;;;
+large_lit_campaign;Gain §R4§W infamy;;;;;;;;;;;;;;
+huge_lit_campaign;Gain §R5§W infamy;;;;;;;;;;;;;;
+tiny_lit_campaign_broke;§YNot Enough Infamy §W(§RClose to Sanctions§W);;;;;;;;;;;;;;
+small_lit_campaign_broke;§YNot Enough Infamy §W(§RClose to Sanctions§W);;;;;;;;;;;;;;
+medium_lit_campaign_broke;§YNot Enough Infamy §W(§RClose to Sanctions§W);;;;;;;;;;;;;;
+large_lit_campaign_broke;§YNot Enough Infamy §W(§RClose to Sanctions§W);;;;;;;;;;;;;;
+huge_lit_campaign_broke;§YNot Enough Infamy §W(§RClose to Sanctions§W);;;;;;;;;;;;;;
 already_has_modifier;Modifier already exists;;;;;;;;;;;;;;
-0K_pop_agri_rgo;ï¿½GCost for RGO change: 100Kï¿½W;;;;;;;;;;;;;;
-50K_pop_agri_rgo;ï¿½GCost for RGO change: 200Kï¿½W;;;;;;;;;;;;;;
-100K_pop_agri_rgo;ï¿½GCost for RGO change: 400Kï¿½W;;;;;;;;;;;;;;
-200K_pop_agri_rgo;ï¿½GCost for RGO change: 600Kï¿½W;;;;;;;;;;;;;;
-300K_pop_agri_rgo;ï¿½GCost for RGO change: 800Kï¿½W;;;;;;;;;;;;;;
-400K_pop_agri_rgo;ï¿½GCost for RGO change: 1Mï¿½W;;;;;;;;;;;;;;
-500K_pop_agri_rgo;ï¿½GCost for RGO change: 1.2Mï¿½W;;;;;;;;;;;;;;
-600K_pop_agri_rgo;ï¿½GCost for RGO change: 1.4Mï¿½W;;;;;;;;;;;;;;
-700K_pop_agri_rgo;ï¿½GCost for RGO change: 1.6Mï¿½W;;;;;;;;;;;;;;
-800K_pop_agri_rgo;ï¿½GCost for RGO change: 1.8Mï¿½W;;;;;;;;;;;;;;
-900K_pop_agri_rgo;ï¿½GCost for RGO change: 2Mï¿½W;;;;;;;;;;;;;;
-1M_pop_agri_rgo;ï¿½GCost for RGO change: 2.4Mï¿½W;;;;;;;;;;;;;;
-1_2M_pop_agri_rgo;ï¿½GCost for RGO change: 2.8Mï¿½W;;;;;;;;;;;;;;
-1_4M_pop_agri_rgo;ï¿½GCost for RGO change: 3.2Mï¿½W;;;;;;;;;;;;;;
-1_6M_pop_agri_rgo;ï¿½GCost for RGO change: 3.6Mï¿½W;;;;;;;;;;;;;;
-1_8M_pop_agri_rgo;ï¿½GCost for RGO change: 4Mï¿½W;;;;;;;;;;;;;;
-0K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 100Kï¿½W;;;;;;;;;;;;;;
-50K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 200Kï¿½W;;;;;;;;;;;;;;
-100K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 400Kï¿½W;;;;;;;;;;;;;;
-200K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 600Kï¿½W;;;;;;;;;;;;;;
-300K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 800Kï¿½W;;;;;;;;;;;;;;
-400K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 1Mï¿½W;;;;;;;;;;;;;;
-500K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 1.2Mï¿½W;;;;;;;;;;;;;;
-600K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 1.4Mï¿½W;;;;;;;;;;;;;;
-700K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 1.6Mï¿½W;;;;;;;;;;;;;;
-800K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 1.8Mï¿½W;;;;;;;;;;;;;;
-900K_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 2Mï¿½W;;;;;;;;;;;;;;
-1M_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 2.4Mï¿½W;;;;;;;;;;;;;;
-1_2M_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 2.8Mï¿½W;;;;;;;;;;;;;;
-1_4M_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 3.2Mï¿½W;;;;;;;;;;;;;;
-1_6M_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 3.6Mï¿½W;;;;;;;;;;;;;;
-1_8M_pop_agri_rgo_broke;ï¿½RNot enough funds for RGO change: 4Mï¿½W;;;;;;;;;;;;;;
-0K_pop_baby_boom;ï¿½G3000 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-100K_pop_baby_boom;ï¿½G2700 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-200K_pop_baby_boom;ï¿½G2400 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-300K_pop_baby_boom;ï¿½G2100 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-400K_pop_baby_boom;ï¿½G1800 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-500K_pop_baby_boom;ï¿½G1500 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-600K_pop_baby_boom;ï¿½G1200 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-700K_pop_baby_boom;ï¿½G900 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-800K_pop_baby_boom;ï¿½G600 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-900K_pop_baby_boom;ï¿½G300 Day Baby Boomï¿½W;;;;;;;;;;;;;;
-above_baby_boom_limit;ï¿½RState above 1 million Populationï¿½W;;;;;;;;;;;;;;
-baby_boom_on_cooldown;ï¿½RBaby Boom on Cooldownï¿½W;;;;;;;;;;;;;;
-not_asia;ï¿½RState not in Asiaï¿½W;;;;;;;;;;;;;;
-is_your_core;ï¿½RYou can not convert your own cores to Coloniesï¿½W;;;;;;;;;;;;;;
-you_are_at_war;ï¿½RYou are currently at warï¿½W;;;;;;;;;;;;;;
+0K_pop_agri_rgo;§GCost for RGO change: 100K§W;;;;;;;;;;;;;;
+50K_pop_agri_rgo;§GCost for RGO change: 200K§W;;;;;;;;;;;;;;
+100K_pop_agri_rgo;§GCost for RGO change: 400K§W;;;;;;;;;;;;;;
+200K_pop_agri_rgo;§GCost for RGO change: 600K§W;;;;;;;;;;;;;;
+300K_pop_agri_rgo;§GCost for RGO change: 800K§W;;;;;;;;;;;;;;
+400K_pop_agri_rgo;§GCost for RGO change: 1M§W;;;;;;;;;;;;;;
+500K_pop_agri_rgo;§GCost for RGO change: 1.2M§W;;;;;;;;;;;;;;
+600K_pop_agri_rgo;§GCost for RGO change: 1.4M§W;;;;;;;;;;;;;;
+700K_pop_agri_rgo;§GCost for RGO change: 1.6M§W;;;;;;;;;;;;;;
+800K_pop_agri_rgo;§GCost for RGO change: 1.8M§W;;;;;;;;;;;;;;
+900K_pop_agri_rgo;§GCost for RGO change: 2M§W;;;;;;;;;;;;;;
+1M_pop_agri_rgo;§GCost for RGO change: 2.4M§W;;;;;;;;;;;;;;
+1_2M_pop_agri_rgo;§GCost for RGO change: 2.8M§W;;;;;;;;;;;;;;
+1_4M_pop_agri_rgo;§GCost for RGO change: 3.2M§W;;;;;;;;;;;;;;
+1_6M_pop_agri_rgo;§GCost for RGO change: 3.6M§W;;;;;;;;;;;;;;
+1_8M_pop_agri_rgo;§GCost for RGO change: 4M§W;;;;;;;;;;;;;;
+0K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 100K§W;;;;;;;;;;;;;;
+50K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 200K§W;;;;;;;;;;;;;;
+100K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 400K§W;;;;;;;;;;;;;;
+200K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 600K§W;;;;;;;;;;;;;;
+300K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 800K§W;;;;;;;;;;;;;;
+400K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 1M§W;;;;;;;;;;;;;;
+500K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 1.2M§W;;;;;;;;;;;;;;
+600K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 1.4M§W;;;;;;;;;;;;;;
+700K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 1.6M§W;;;;;;;;;;;;;;
+800K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 1.8M§W;;;;;;;;;;;;;;
+900K_pop_agri_rgo_broke;§RNot enough funds for RGO change: 2M§W;;;;;;;;;;;;;;
+1M_pop_agri_rgo_broke;§RNot enough funds for RGO change: 2.4M§W;;;;;;;;;;;;;;
+1_2M_pop_agri_rgo_broke;§RNot enough funds for RGO change: 2.8M§W;;;;;;;;;;;;;;
+1_4M_pop_agri_rgo_broke;§RNot enough funds for RGO change: 3.2M§W;;;;;;;;;;;;;;
+1_6M_pop_agri_rgo_broke;§RNot enough funds for RGO change: 3.6M§W;;;;;;;;;;;;;;
+1_8M_pop_agri_rgo_broke;§RNot enough funds for RGO change: 4M§W;;;;;;;;;;;;;;
+0K_pop_baby_boom;§G3000 Day Baby Boom§W;;;;;;;;;;;;;;
+100K_pop_baby_boom;§G2700 Day Baby Boom§W;;;;;;;;;;;;;;
+200K_pop_baby_boom;§G2400 Day Baby Boom§W;;;;;;;;;;;;;;
+300K_pop_baby_boom;§G2100 Day Baby Boom§W;;;;;;;;;;;;;;
+400K_pop_baby_boom;§G1800 Day Baby Boom§W;;;;;;;;;;;;;;
+500K_pop_baby_boom;§G1500 Day Baby Boom§W;;;;;;;;;;;;;;
+600K_pop_baby_boom;§G1200 Day Baby Boom§W;;;;;;;;;;;;;;
+700K_pop_baby_boom;§G900 Day Baby Boom§W;;;;;;;;;;;;;;
+800K_pop_baby_boom;§G600 Day Baby Boom§W;;;;;;;;;;;;;;
+900K_pop_baby_boom;§G300 Day Baby Boom§W;;;;;;;;;;;;;;
+above_baby_boom_limit;§RState above 1 million Population§W;;;;;;;;;;;;;;
+baby_boom_on_cooldown;§RBaby Boom on Cooldown§W;;;;;;;;;;;;;;
+not_asia;§RState not in Asia§W;;;;;;;;;;;;;;
+is_your_core;§RYou can not convert your own cores to Colonies§W;;;;;;;;;;;;;;
+you_are_at_war;§RYou are currently at war§W;;;;;;;;;;;;;;
 province_selector;Province Selector;;;;;;;;;;;;;;;;;;;;;;;;;;;x
 PS_unlocked;PS Building Unlocked;;;;;;;;;;;;;x
 PS_unlocked_desc;You can now build Province Selector buildings.;;;;;;;;;;;;;x
@@ -323,31 +323,32 @@ national_idea_edge_left; ;;;;;;;;;;;;;x
 national_idea_edge_left_desc; ;;;;;;;;;;;;;x
 national_idea_edge_right; ;;;;;;;;;;;;;x
 national_idea_edge_right_desc; ;;;;;;;;;;;;;x
-national_idea1_bar;National Idea 1 (Unselected) \nï¿½WNational idea unlocks 1836;;;;;;;;;;;;;x
-national_idea2_bar;National Idea 2 (Unselected) \nï¿½WNational idea unlocks 1850;;;;;;;;;;;;;x
-national_idea3_bar;National Idea 3 (Unselected) \nï¿½WNational idea unlocks 1865;;;;;;;;;;;;;x
-national_idea4_bar;National Idea 4 (Unselected) \nï¿½WNational idea unlocks 1880;;;;;;;;;;;;;x
-national_idea5_bar;National Idea 5 (Unselected) \nï¿½WNational idea unlocks 1895;;;;;;;;;;;;;x
-army_morale_idea_bar;National Idea (Selected) \nï¿½WArmy Morale Idea\nï¿½G+30% ï¿½WArmy Morale;;;;;;;;;;;;;x
-army_organisation_idea_bar;National Idea (Selected) \nï¿½WArmy Organisation Idea\nï¿½G+15% ï¿½WArmy Organisation;;;;;;;;;;;;;x
-military_supplies_idea_bar;National Idea (Selected) \nï¿½WMilitary Supplies Idea\nï¿½G-10% ï¿½WMilitary Supplies;;;;;;;;;;;;;x
-military_hospitals_idea_bar;National Idea (Selected) \nï¿½WMilitary Hospitals Idea\nï¿½G+10% ï¿½WMilitary Hospitals;;;;;;;;;;;;;x
-reinforce_rate_idea_bar;National Idea (Selected) \nï¿½WReinforce Rate Idea\nï¿½G+10% ï¿½WReinforce Rate;;;;;;;;;;;;;x
-leadership_idea_bar;National Idea (Selected) \nï¿½WLeadership Idea\nï¿½G+1 ï¿½WMonthly Leadership;;;;;;;;;;;;;x
-prestige_idea_bar;National Idea (Selected) \nï¿½WPrestige Idea\nï¿½G+0.3 ï¿½WMonthly Prestige;;;;;;;;;;;;;x
-navy_organisation_idea_bar;National Idea (Selected) \nï¿½WNavy Organisation Idea\nï¿½G+20% ï¿½WNavy Organisation;;;;;;;;;;;;;x
-expansion_idea_bar;National Idea (Selected) \nï¿½WExpansion Idea\nï¿½G-0.05 ï¿½WInfamy Decay;;;;;;;;;;;;;x
-assimilation_idea_bar;National Idea (Selected) \nï¿½WAssimilation Idea\nï¿½G+0.04 ï¿½WAssimilation Chance & ï¿½G+50% ï¿½WRate;;;;;;;;;;;;;x
-farming_idea_bar;National Idea (Selected) \nï¿½WFarming Idea\nï¿½G+30% ï¿½WFarming Efficiency;;;;;;;;;;;;;x
-mining_idea_bar;National Idea (Selected) \nï¿½WMining Idea\nï¿½G+30% ï¿½WMining Efficiency;;;;;;;;;;;;;x
-consumer_goods_idea_bar;National Idea (Selected) \nï¿½WConsumer Idea\nï¿½G+6% ï¿½WConsumer Goods Factory Output;;;;;;;;;;;;;x
-industrial_goods_idea_bar;National Idea (Selected) \nï¿½WIndustrial Goods Idea\nï¿½G+6% ï¿½WIndustrial Goods Factory Output;;;;;;;;;;;;;x
-domestic_idea_bar;National Idea (Selected) \nï¿½WDomestic Idea\nï¿½G-0.05 ï¿½WPOP Militancy Modifier;;;;;;;;;;;;;x
-education_idea_bar;National Idea (Selected) \nï¿½WEducation Idea\nï¿½G+15% ï¿½WEducation Efficiency;;;;;;;;;;;;;x
-zprovince_migration_title;ï¿½GMigration Attraction;;;;;;;;;x;;;;
+national_idea1_bar;National Idea 1 (Unselected) \n§WNational idea unlocks 1836;;;;;;;;;;;;;x
+national_idea2_bar;National Idea 2 (Unselected) \n§WNational idea unlocks 1850;;;;;;;;;;;;;x
+national_idea3_bar;National Idea 3 (Unselected) \n§WNational idea unlocks 1865;;;;;;;;;;;;;x
+national_idea4_bar;National Idea 4 (Unselected) \n§WNational idea unlocks 1880;;;;;;;;;;;;;x
+national_idea5_bar;National Idea 5 (Unselected) \n§WNational idea unlocks 1895;;;;;;;;;;;;;x
+army_morale_idea_bar;National Idea (Selected) \n§WArmy Morale Idea\n§G+30% §WArmy Morale;;;;;;;;;;;;;x
+army_organisation_idea_bar;National Idea (Selected) \n§WArmy Organisation Idea\n§G+15% §WArmy Organisation;;;;;;;;;;;;;x
+military_supplies_idea_bar;National Idea (Selected) \n§WMilitary Supplies Idea\n§G-10% §WMilitary Supplies;;;;;;;;;;;;;x
+military_hospitals_idea_bar;National Idea (Selected) \n§WMilitary Hospitals Idea\n§G+10% §WMilitary Hospitals;;;;;;;;;;;;;x
+reinforce_rate_idea_bar;National Idea (Selected) \n§WReinforce Rate Idea\n§G+10% §WReinforce Rate;;;;;;;;;;;;;x
+leadership_idea_bar;National Idea (Selected) \n§WLeadership Idea\n§G+1 §WMonthly Leadership;;;;;;;;;;;;;x
+prestige_idea_bar;National Idea (Selected) \n§WPrestige Idea\n§G+0.3 §WMonthly Prestige;;;;;;;;;;;;;x
+navy_organisation_idea_bar;National Idea (Selected) \n§WNavy Organisation Idea\n§G+20% §WNavy Organisation;;;;;;;;;;;;;x
+expansion_idea_bar;National Idea (Selected) \n§WExpansion Idea\n§G-0.05 §WInfamy Decay;;;;;;;;;;;;;x
+assimilation_idea_bar;National Idea (Selected) \n§WAssimilation Idea\n§G+0.04 §WAssimilation Chance & §G+50% §WRate;;;;;;;;;;;;;x
+farming_idea_bar;National Idea (Selected) \n§WFarming Idea\n§G+30% §WFarming Efficiency;;;;;;;;;;;;;x
+mining_idea_bar;National Idea (Selected) \n§WMining Idea\n§G+30% §WMining Efficiency;;;;;;;;;;;;;x
+consumer_goods_idea_bar;National Idea (Selected) \n§WConsumer Idea\n§G+6% §WConsumer Goods Factory Output;;;;;;;;;;;;;x
+industrial_goods_idea_bar;National Idea (Selected) \n§WIndustrial Goods Idea\n§G+6% §WIndustrial Goods Factory Output;;;;;;;;;;;;;x
+domestic_idea_bar;National Idea (Selected) \n§WDomestic Idea\n§G-0.05 §WPOP Militancy Modifier;;;;;;;;;;;;;x
+education_idea_bar;National Idea (Selected) \n§WEducation Idea\n§G+15% §WEducation Efficiency;;;;;;;;;;;;;x
+PROV3298;Tshushima;;;;;;;;;;;;;x
+zprovince_migration_title;§GMigration Attraction;;;;;;;;;x;;;;
 zprovince_migration_desc;Gives a large bonus to migration to the targeted province. This decision does not increase the chance of receiving immigrants from other countries, it only redirects them to the targetted province. If a province has more than 5% RGO unemployment then the modifier will stop working and should be reset.;;;;;;;;;x;;;;
-EVTDESC92101;ï¿½B1.ï¿½bMigration attraction to a province.\nï¿½B2.ï¿½b Cancels migration attraction to province.\nï¿½B3.ï¿½b Pay 500k to make a supply depot. Creating new depots, battles, and occupation will destroy depots.\nï¿½B4.ï¿½b Adds 1% - (pop literacy/200) literacy per year for 10 years to state. Costs 1 Infamy per state size level.\nï¿½B5.ï¿½b Changes farm RGO. Gives Cooldown.\nï¿½B6.ï¿½b Changes mine RGO. Gives Cooldown.\nï¿½B7.ï¿½b Convert Asian State to Colony.\nï¿½B8.ï¿½bGenocide State\nï¿½B9.ï¿½bRemove all Genocide Modifiers.\nï¿½B10.ï¿½bMove any statue to a different province.\nï¿½B11.ï¿½bEnd Province Event.;;;;;;;;;;;;;x
-EVTDESC92102;ï¿½B1.ï¿½bMigration attraction to a province.\nï¿½B2.ï¿½b Cancels migration attraction to province.\nï¿½B3.ï¿½b Pay 500k to make a supply depot. Creating new depots, battles, and occupation will destroy depots.\nï¿½B4.ï¿½b Adds 1% - (pop literacy/200) literacy per year for 10 years to state. Costs 1 Infamy per state size level.\nï¿½B5.ï¿½b Changes farm RGO. Gives Cooldown.\nï¿½B6.ï¿½b Changes mine RGO. Gives Cooldown.\nï¿½B7.ï¿½b Convert Asian State to Colony.\nï¿½B8.ï¿½bMove any statue to a different province.\nï¿½B9.ï¿½bEnd Province Event.;;;;;;;;;;;;;x
+EVTDESC92101;§B1.§bMigration attraction to a province.\n§B2.§b Cancels migration attraction to province.\n§B3.§b Pay 500k to make a supply depot. Creating new depots, battles, and occupation will destroy depots.\n§B4.§b Adds 1% - (pop literacy/200) literacy per year for 10 years to state. Costs 1 Infamy per state size level.\n§B5.§b Changes farm RGO. Gives Cooldown.\n§B6.§b Changes mine RGO. Gives Cooldown.\n§B7.§b Convert Asian State to Colony.\n§B8.§bGenocide State\n§B9.§bRemove all Genocide Modifiers.\n§B10.§bMove any statue to a different province.\n§B11.§bEnd Province Event.;;;;;;;;;;;;;x
+EVTDESC92102;§B1.§bMigration attraction to a province.\n§B2.§b Cancels migration attraction to province.\n§B3.§b Pay 500k to make a supply depot. Creating new depots, battles, and occupation will destroy depots.\n§B4.§b Adds 1% - (pop literacy/200) literacy per year for 10 years to state. Costs 1 Infamy per state size level.\n§B5.§b Changes farm RGO. Gives Cooldown.\n§B6.§b Changes mine RGO. Gives Cooldown.\n§B7.§b Convert Asian State to Colony.\n§B8.§bMove any statue to a different province.\n§B9.§bEnd Province Event.;;;;;;;;;;;;;x
 EVTNAME91737;Agriculture RGO Change;;;;;;;;;;;;;;;;;;;;;;;x
 EVTDESC91737;Choose to change a province to the following RGO types.;;;;;;;;;;;;;;;;;;;;;;;x
 EVT91737OPTA;Change province to produce Wool.;;;;;;;;;;;;;;;;;;;;;;;x
@@ -362,7 +363,7 @@ EVT91737OPTL;Change province to produce Fish.;;;;;;;;;;;;;;;;;;;;;;;x
 EVT91737OPTM;Change province to produce Timber.;;;;;;;;;;;;;;;;;;;;;;;x
 EVT91737OPTZ;I'd rather not change anything.;;;;;;;;;;;;;;;;;;;;;;;x
 changing_agriculture;Changing Agriculture;;;;;;;;;;;;;x
-capital_supply_depot;Capital Supply Depot\nï¿½WCapital Supply Depots will not be destroyed unless the capital is moved somewhere else.;;;;;;;;;;;;;x
+capital_supply_depot;Capital Supply Depot\n§WCapital Supply Depots will not be destroyed unless the capital is moved somewhere else.;;;;;;;;;;;;;x
 supply_depot;Supply Depot;;;;;;;;;;;;;x
 supply_depot_destroyed;Supply Depot Recently Destroyed;;;;;;;;;;;;;x
 supply_depot_destroyed_desc;We require time to procure new supplies before we can build another supply depot.;;;;;;;;;;;;;x
@@ -373,23 +374,23 @@ grant_irish_parliament_seats_title;Grant the Irish Representation;;;;;;;;;;;;;x
 grant_irish_parliament_seats_desc;The Act of Union of 1800 denied the Irish proper representation in the UK government. It is time to rectify this injustice by granting the Irish seats in Parliament, ensuring their voices are heard and their interests represented.;;;;;;;;;;;;;x
 integrate_irish_title;Integrate the Irish;;;;;;;;;;;;;x
 integrate_irish_desc;We must integrate the Irish into our country.;;;;;;;;;;;;;x
-irish_acceptance_progression;@IRE ï¿½GThis is required to progress for Irish Acceptance.ï¿½b;;;;;;;;;;;;;x
+irish_acceptance_progression;@IRE §GThis is required to progress for Irish Acceptance.§b;;;;;;;;;;;;;x
 sepoy_rebellion_ended;End of Sepoy Rebellion;;;;;;;;;;;;;x
 sepoy_rebellion;Sepoy Rebellion;;;;;;;;;;;;x
 napoleon_iii;Napoleon III;x
-napoleon_iii_desc;Napoleon III (Charles Louis Napolï¿½on Bonaparte 20 April 1808 ï¿½ 9 January 1873) was the first President of France (as Louis-Napolï¿½on Bonaparte) from 1848 to 1852 and Emperor of the French from 1852 to 1870. A nephew of Napoleon I, he was the last monarch to reign over France. Elected to the presidency of the Second Republic in 1848, he seized power by force in 1851, when he could not constitutionally be reelected he later proclaimed himself Emperor of the French. He founded the Second Empire, reigning until the defeat of the French Army and his capture by Prussia and its allies at the Battle of Sedan in 1870. Napoleon III was a popular monarch, who used plebiscites to guide his actions, oversaw the modernisation of the French economy and worked to have the centre of Paris rebuilt following Napoleon III style guidelines. He expanded the French overseas empire and made the French merchant navy the second largest in the world, engaged in the Crimean War, the Second Italian War of Independence, the Second Franco-Mexican War, as well as the disastrous Franco-Prussian War, in which he served alongside his soldiers during the fight, an uncommon action for a head of state in the modern era.;x
+napoleon_iii_desc;Napoleon III (Charles Louis Napoléon Bonaparte 20 April 1808 – 9 January 1873) was the first President of France (as Louis-Napoléon Bonaparte) from 1848 to 1852 and Emperor of the French from 1852 to 1870. A nephew of Napoleon I, he was the last monarch to reign over France. Elected to the presidency of the Second Republic in 1848, he seized power by force in 1851, when he could not constitutionally be reelected he later proclaimed himself Emperor of the French. He founded the Second Empire, reigning until the defeat of the French Army and his capture by Prussia and its allies at the Battle of Sedan in 1870. Napoleon III was a popular monarch, who used plebiscites to guide his actions, oversaw the modernisation of the French economy and worked to have the centre of Paris rebuilt following Napoleon III style guidelines. He expanded the French overseas empire and made the French merchant navy the second largest in the world, engaged in the Crimean War, the Second Italian War of Independence, the Second Franco-Mexican War, as well as the disastrous Franco-Prussian War, in which he served alongside his soldiers during the fight, an uncommon action for a head of state in the modern era.;x
 napoleon_iii_legacy;Napoleon The Third's Legacy;x
 napoleon_iii_legacy_desc;Napoleon wasn't the best, wasn't perfect, but he has led us for a good duration of time fighting against adversaries, and ensuring the French State would be strong enough to fight a united Germany/Prussia, now that hes gone, its best to preserve his reign and existance.;x
 proclaim_second_empire_title;Proclaim Second French Empire;;;;;;;;;;;;x
-proclaim_second_empire_desc;As Louis Napoleon grasped dictatorial power and introduced a harsh constitution he took the next step and held a referendum for the reintroduction of the Empire. Nearly 8 million Frenchmen voted yes and he became French Emperor under the name Napoleon III. \nï¿½RBonapartiste is the required Party;;;;;;;;;;;;x
+proclaim_second_empire_desc;As Louis Napoleon grasped dictatorial power and introduced a harsh constitution he took the next step and held a referendum for the reintroduction of the Empire. Nearly 8 million Frenchmen voted yes and he became French Emperor under the name Napoleon III. \n§RBonapartiste is the required Party;;;;;;;;;;;;x
 austrian_annex_south_german_confederation_title;Become the South German Confederation;;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
 austrian_annex_south_german_confederation_desc;While Germany was not united until the proclamation of the German Empire, following the Franco-Prussian war, rising nationalism in the 19th century had meant that unification had been on the cards long before that, with the Frankfurt assembly of 1848 being an important forerunner. By achieving a dominant position among the South German states, we can form the South German Confederation.;;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,
 austrian_form_south_german_confederation_title;Create the South German Confederation;;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,,,
 austrian_form_south_german_confederation_desc;With our dominant position over the south German states, we can create the South German Confederation -- a union that would be under our full control, and a more useful ally than the nations separately.;;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,
-oil_spawn_chance;\nï¿½GIncrease Chance of Oil Spawn by 90% (Tech still required)ï¿½W;;;;;;;;;;;;;;
+oil_spawn_chance;\n§GIncrease Chance of Oil Spawn by 90% (Tech still required)§W;;;;;;;;;;;;;;
 EVTDESC100000;In 1860, Queen Isabella II of Spain faced growing opposition due to her perceived political favoritism, corruption in the royal court, and failure to implement meaningful reforms. Her reign had become increasingly unstable, prompting liberal and progressive factions to advocate for her removal. Although she remained on the throne until 1868, by 1860, political discourse was already rife with discussions about alternative leadership.;;;;;;;;;;;;;x,,,,,,,,,,,,,,,,,,,,
-form_roman_empire_ottoman;@TUR ï¿½GOttoman cores can be acquired in a secondary decision.ï¿½b;;;;;;;;;;;;;x
-form_roman_empire_austria;@AUS ï¿½GAustria cores can be acquired in a secondary decision.ï¿½b;;;;;;;;;;;;;x
+form_roman_empire_ottoman;@TUR §GOttoman cores can be acquired in a secondary decision.§b;;;;;;;;;;;;;x
+form_roman_empire_austria;@AUS §GAustria cores can be acquired in a secondary decision.§b;;;;;;;;;;;;;x
 BAG;Bagirmi;;;;;;;;;;;;;x;
 BAG_ADJ;Bagirmi;;;;;;;;;;;;;x;
 ADA;Adamawa;;;;;;;;;;;;;x;
@@ -427,87 +428,87 @@ republic_ideas_buff_title;Gain support for a new leader;;;;;;;;;;;;x
 republic_ideas_buff_desc;Though Isabella II has been cast down from the throne, her shadow lingers over Spain. To republicans, she is the last relic of a corrupt monarchy, a reminder of the misrule and decadence that brought Spain to ruin. Yet to her dwindling supporters, she remains a figurehead ? a living symbol of the crown?s claim, however tarnished. The Republic must decide whether to tolerate her presence as a powerless exile or erase the last vestiges of Bourbon rule. Only then can Spain truly embrace its new republican destiny.;;;;;;;;;;;;x
 early_scramble_for_africa_tiny;Early Tiny African Concession;;;;;;;;;;;;x
 early_scramble_for_africa_tiny_short;Demand $STATE$;;;;;;;;;;;;x
-early_scramble_for_africa_tiny_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Nationalism & Imperialism.ï¿½W;;;;;;;;;;;;x
+early_scramble_for_africa_tiny_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Nationalism & Imperialism.§W;;;;;;;;;;;;x
 early_scramble_for_africa_tiny_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 early_scramble_for_africa_small;Early Small African Concession;;;;;;;;;;;;x
 early_scramble_for_africa_small_short;Demand $STATE$;;;;;;;;;;;;x
-early_scramble_for_africa_small_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Nationalism & Imperialism.ï¿½W;;;;;;;;;;;;x
+early_scramble_for_africa_small_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Nationalism & Imperialism.§W;;;;;;;;;;;;x
 early_scramble_for_africa_small_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 early_scramble_for_africa_medium;Early Medium African Concession;;;;;;;;;;;;x
 early_scramble_for_africa_medium_short;Demand $STATE$;;;;;;;;;;;;x
-early_scramble_for_africa_medium_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Nationalism & Imperialism.ï¿½W;;;;;;;;;;;;x
+early_scramble_for_africa_medium_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Nationalism & Imperialism.§W;;;;;;;;;;;;x
 early_scramble_for_africa_medium_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 early_scramble_for_africa_large;Early Large African Concession;;;;;;;;;;;;x
 early_scramble_for_africa_large_short;Demand $STATE$;;;;;;;;;;;;x
-early_scramble_for_africa_large_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Nationalism & Imperialism.ï¿½W;;;;;;;;;;;;x
+early_scramble_for_africa_large_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Nationalism & Imperialism.§W;;;;;;;;;;;;x
 early_scramble_for_africa_large_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 early_scramble_for_africa_huge;Early Huge African Concession;;;;;;;;;;;;x
 early_scramble_for_africa_huge_short;Demand $STATE$;;;;;;;;;;;;x
-early_scramble_for_africa_huge_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Nationalism & Imperialism.ï¿½W;;;;;;;;;;;;x
+early_scramble_for_africa_huge_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Nationalism & Imperialism.§W;;;;;;;;;;;;x
 early_scramble_for_africa_huge_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 scramble_for_africa_tiny;Tiny African Concession;;;;;;;;;;;;x
 scramble_for_africa_tiny_short;Demand $STATE$;;;;;;;;;;;;x
-scramble_for_africa_tiny_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Revolution & Counterrevolution.ï¿½W;;;;;;;;;;;;x
+scramble_for_africa_tiny_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Revolution & Counterrevolution.§W;;;;;;;;;;;;x
 scramble_for_africa_tiny_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 scramble_for_africa_small;Small African Concession;;;;;;;;;;;;x
 scramble_for_africa_small_short;Demand $STATE$;;;;;;;;;;;;x
-scramble_for_africa_small_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Revolution & Counterrevolution.ï¿½W;;;;;;;;;;;;x
+scramble_for_africa_small_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Revolution & Counterrevolution.§W;;;;;;;;;;;;x
 scramble_for_africa_small_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 scramble_for_africa_medium;Medium African Concession;;;;;;;;;;;;x
 scramble_for_africa_medium_short;Demand $STATE$;;;;;;;;;;;;x
-scramble_for_africa_medium_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Revolution & Counterrevolution.ï¿½W;;;;;;;;;;;;x
+scramble_for_africa_medium_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Revolution & Counterrevolution.§W;;;;;;;;;;;;x
 scramble_for_africa_medium_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 scramble_for_africa_large;Large African Concession;;;;;;;;;;;;x
 scramble_for_africa_large_short;Demand $STATE$;;;;;;;;;;;;x
-scramble_for_africa_large_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Revolution & Counterrevolution.ï¿½W;;;;;;;;;;;;x
+scramble_for_africa_large_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Revolution & Counterrevolution.§W;;;;;;;;;;;;x
 scramble_for_africa_large_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 scramble_for_africa_huge;Huge African Concession;;;;;;;;;;;;x
 scramble_for_africa_huge_short;Demand $STATE$;;;;;;;;;;;;x
-scramble_for_africa_huge_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with Revolution & Counterrevolution.ï¿½W;;;;;;;;;;;;x
+scramble_for_africa_huge_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with Revolution & Counterrevolution.§W;;;;;;;;;;;;x
 scramble_for_africa_huge_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_tiny;Late Tiny African Concession;;;;;;;;;;;;x
 late_scramble_for_africa_tiny_short;Demand $STATE$;;;;;;;;;;;;x
-late_scramble_for_africa_tiny_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession.;;;;;;;;;;;;x
+late_scramble_for_africa_tiny_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_tiny_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_small;Late Small African Concession;;;;;;;;;;;;x
 late_scramble_for_africa_small_short;Demand $STATE$;;;;;;;;;;;;x
-late_scramble_for_africa_small_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession.;;;;;;;;;;;;x
+late_scramble_for_africa_small_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_small_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_medium;Late Medium African Concession;;;;;;;;;;;;x
 late_scramble_for_africa_medium_short;Demand $STATE$;;;;;;;;;;;;x
-late_scramble_for_africa_medium_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession.;;;;;;;;;;;;x
+late_scramble_for_africa_medium_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_medium_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_large;Late Large African Concession;;;;;;;;;;;;x
 late_scramble_for_africa_large_short;Demand $STATE$;;;;;;;;;;;;x
-late_scramble_for_africa_large_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession.;;;;;;;;;;;;x
+late_scramble_for_africa_large_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_large_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_huge;Late Huge African Concession;;;;;;;;;;;;x
 late_scramble_for_africa_huge_short;Demand $STATE$;;;;;;;;;;;;x
-late_scramble_for_africa_huge_desc;Force an ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession.;;;;;;;;;;;;x
+late_scramble_for_africa_huge_desc;Force an §Yuncivilized country§W to secede territory to form a colonial concession.;;;;;;;;;;;;x
 late_scramble_for_africa_huge_setup;Demand that $RECIPIENT$ secede territory to form a colonial concession.;;;;;;;;;;;;x
 early_scramble_for_africa_conquest;Early African Conquest;;;;;;;;;;;;x
 early_scramble_for_africa_conquest_short;Annex $RECIPIENT$;;;;;;;;;;;;x
-early_scramble_for_africa_conquest_desc;Annex a ï¿½Ycountryï¿½W, ï¿½GImprove Infamy Cost with Nationalism & Imperialism.ï¿½W;;;;;;;;;;;;x
+early_scramble_for_africa_conquest_desc;Annex a §Ycountry§W, §GImprove Infamy Cost with Nationalism & Imperialism.§W;;;;;;;;;;;;x
 early_scramble_for_africa_conquest_setup;Annex $RECIPIENT$;;;;;;;;;;;;x
 scramble_for_africa_conquest;African Conquest;;;;;;;;;;;;x
 scramble_for_africa_conquest_short;Annex $RECIPIENT$;;;;;;;;;;;;x
-scramble_for_africa_conquest_desc;Annex a single-state ï¿½Ycountryï¿½W, ï¿½GImprove Infamy Cost with Revolution & Counterrevolution.ï¿½W;;;;;;;;;;;;x
+scramble_for_africa_conquest_desc;Annex a single-state §Ycountry§W, §GImprove Infamy Cost with Revolution & Counterrevolution.§W;;;;;;;;;;;;x
 scramble_for_africa_conquest_setup;Annex $RECIPIENT$;;;;;;;;;;;;x
 late_scramble_for_africa_conquest;Late African Conquest;;;;;;;;;;;;x
 late_scramble_for_africa_conquest_short;Annex $RECIPIENT$;;;;;;;;;;;;x
-late_scramble_for_africa_conquest_desc;Annex a single-state ï¿½Ycountryï¿½W;;;;;;;;;;;;x
+late_scramble_for_africa_conquest_desc;Annex a single-state §Ycountry§W;;;;;;;;;;;;x
 late_scramble_for_africa_conquest_setup;Annex $RECIPIENT$;;;;;;;;;;;;x
 early_scramble_for_africa_capital;Early African Take Capital;;;;;;;;;;;;;x
-early_scramble_for_africa_capital_desc;Take the Capital region of a ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with ï¿½YNationalism & Imperialism.ï¿½W;;;;;;;;;;;;;x
+early_scramble_for_africa_capital_desc;Take the Capital region of a §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with §YNationalism & Imperialism.§W;;;;;;;;;;;;;x
 early_scramble_for_africa_capital_setup;Take Capital region $STATE$ of $RECIPIENT$;;;;;;;;;;;;;x
 early_scramble_for_africa_capital_short;Takes Capital from $RECIPIENT$;;;;;;;;;;;;;x
 ottoman_egypt_expansion_title;Restore Ottoman Authority in Egypt;;;;;;;;;;;;x
 scramble_for_africa_capital;African Take Capital;;;;;;;;;;;;;x
-scramble_for_africa_capital_desc;Take the Capital region of a ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession, ï¿½GImprove Infamy Cost with ï¿½YRevolution & Counterrevolution.ï¿½W;;;;;;;;;;;;;x
+scramble_for_africa_capital_desc;Take the Capital region of a §Yuncivilized country§W to secede territory to form a colonial concession, §GImprove Infamy Cost with §YRevolution & Counterrevolution.§W;;;;;;;;;;;;;x
 scramble_for_africa_capital_setup;Take Capital region $STATE$ of $RECIPIENT$;;;;;;;;;;;;;x
 scramble_for_africa_capital_short;Takes Capital from $RECIPIENT$;;;;;;;;;;;;;x
 late_scramble_for_africa_capital;Late African Take Capital;;;;;;;;;;;;;x
-late_scramble_for_africa_capital_desc;Take the Capital region of a ï¿½Yuncivilized countryï¿½W to secede territory to form a colonial concession.;;;;;;;;;;;;;x
+late_scramble_for_africa_capital_desc;Take the Capital region of a §Yuncivilized country§W to secede territory to form a colonial concession.;;;;;;;;;;;;;x
 late_scramble_for_africa_capital_setup;Take Capital region $STATE$ of $RECIPIENT$;;;;;;;;;;;;;x
 late_scramble_for_africa_capital_short;Takes Capital from $RECIPIENT$;;;;;;;;;;;;;x
 ottoman_egypt_expansion_title;Restore Ottoman Authority in Egypt;;;;;;;;;;;;x
@@ -515,23 +516,23 @@ ottoman_egypt_expansion_desc;Egypt was once the jewel of the Ottoman domains, th
 EVTNAME31525;January Uprising of $YEAR$;;;;;;;;;;;;x
 EVTDESC31525;The restless Poles have once again risen against the authority of the Tsar. Secret societies and nationalists have stirred the population into revolt, calling for independence and the restoration of their old Commonwealth. Though their forces are poorly organized and ill-equipped, the rebellion has spread across towns and villages, threatening imperial order in the western provinces. Our armies remain strong and loyal, but dealing with these insurgents will require either swift repression or a more cautious policy of leniency. To show weakness risks encouraging further unrest, yet to crush them mercilessly may earn the condemnation of Europe. How shall we respond to this act of defiance?;;;;;;;;;;;;x
 EVTDESC90808;The Warlord Era was the period in the history of the Republic of China between 1916 and 1928, when control of the country was divided between rival military cliques of the Beiyang Army and other regional factions. It began after the death of Yuan Shikai, the President of China after the Xinhai Revolution had overthrown the Qing dynasty and established the Republic of China in 1912.;;;;;;;;;;;;x
-ottomanism_embrace;ï¿½GGain an Increase in Assimilation Chance with this Decisionï¿½b;;;;;;;;;;;;x
+ottomanism_embrace;§GGain an Increase in Assimilation Chance with this Decision§b;;;;;;;;;;;;x
 russify_polish_state_title;Russify the Polish State;;;;;;;;;;;;x
 russify_polish_state_desc;The recent uprising in the Polish lands has revealed the persistent weakness of imperial authority in the region. Despite our efforts to restore order, Polish nationalism remains a disruptive force, threatening the peace and unity of the Empire. To prevent further unrest, the government proposes a policy of full integration. Administrative, educational, and cultural institutions will be restructured to reflect Russian governance and values. The use of the Russian language will be mandated in schools and public offices, and the influence of foreign and local nationalist elements will be diminished. Though some may view these measures as harsh, they are necessary to ensure lasting stability and loyalty within the western provinces of the Empire. Only through firm and consistent policy can these lands be made truly Russian in character and allegiance.;;;;;;;;;;;;x
 taiwan_trade_port_colonial_company;Formosan Treaty Port;;;;;;;;;;;;x
-taiwan_trade_port_buff;ï¿½GGain an Increase in Treaty Port output due to increased naval presenceï¿½b;;;;;;;;;;;;x
-genocide_on_cooldown;ï¿½ROn Cooldownï¿½W;;;;;;;;;;;;x
-genocide_infamy_limit;ï¿½RNot enough Infamy (Close to Sanctions)ï¿½W;;;;;;;;;;;;x
-genocide_removal_warning;ï¿½RWarning will remove all Genocide modifiersï¿½W;;;;;;;;;;;;x
-zwill_receive_title;ï¿½YRequest A Grant;;;;;;;;;;;;x
+taiwan_trade_port_buff;§GGain an Increase in Treaty Port output due to increased naval presence§b;;;;;;;;;;;;x
+genocide_on_cooldown;§ROn Cooldown§W;;;;;;;;;;;;x
+genocide_infamy_limit;§RNot enough Infamy (Close to Sanctions)§W;;;;;;;;;;;;x
+genocide_removal_warning;§RWarning will remove all Genocide modifiers§W;;;;;;;;;;;;x
+zwill_receive_title;§YRequest A Grant;;;;;;;;;;;;x
 zwill_receive_desc;This will request a grant from other players. Please note they must have choosen the decision to enable giving grants for the request to go through. It can be reversed at any time.;;;;;;;;;;;;x
 #will_not_receive_title;Disable Receiving Grants;;;;;;;;;;;;x;;;
 #will_not_receive_desc;This will prohibit other players from giving us grants. It can be reversed at any time.;;;;;;;;;;;;x;;;
-zwill_give_title;ï¿½YEnable Giving Grants;;;;;;;;;;;;x
+zwill_give_title;§YEnable Giving Grants;;;;;;;;;;;;x
 zwill_give_desc;This will allow us to give grants to other players. It must be activated before a player chooses to request grants. It can be reversed at any time.;;;;;;;;;;;;x
-zwill_not_give_title;ï¿½YDisable Giving Grants;;;;;;;;;;;;x
-zwill_not_give_desc;This will prevent us from getting events when other players request grants and lend lease requests. It can be reversed at any time.ï¿½!;;;;;;;;;;;;x
-zrequest_lend_lease_title;ï¿½YRequest Lend Lease;;;;;;;;;;;;x
+zwill_not_give_title;§YDisable Giving Grants;;;;;;;;;;;;x
+zwill_not_give_desc;This will prevent us from getting events when other players request grants and lend lease requests. It can be reversed at any time.§!;;;;;;;;;;;;x
+zrequest_lend_lease_title;§YRequest Lend Lease;;;;;;;;;;;;x
 zrequest_lend_lease_desc;This will request military or industrial goods from other players, similar to a grant. Please note the sender needs to have the "Economic Responsibility" tech in order to recieve the request.;;;;;;;;;;;;x
 EVTNAME245000;End of the Ruhr Boom;;;;;;;;;;;;x
 EVTDESC245000;The Ruhr area, formerly parts of the counties of Berg, Mark and Cleves, is changing day by day. Every day new coal pits, mines and shafts are opened up to supply the ever expanding Prussian railway networks, and lately, supported by imports of British industrial technology, factories are springing up like mushrooms after an autumn rain. The Ruhr is booming, and the example could easily spread to the rest of Germany, if only it were given a little nudge out the door.;;;;;;;;;;;;x
@@ -546,12 +547,12 @@ EIC_independent_conservative;Imperial Conservative Party;;;;;;;;;;;;x
 EIC_independent_liberal;Responsible Rule Party;;;;;;;;;;;;x
 EIC_independent_anarcho_liberal;National Alliance Party;;;;;;;;;;;;x
 EIC_independent_reactionary;Imperial Governance League;;;;;;;;;;;;x
-EIC_independent_socialist;Indian National Congress;CongrAï¿½s national indien;Indischer Nationalkongress;;Congreso Nacional Indio;;;;;;;;;x;;
+EIC_independent_socialist;Indian National Congress;CongrA¨s national indien;Indischer Nationalkongress;;Congreso Nacional Indio;;;;;;;;;x;;
 EIC_independent_communist;Indian Socialist Patriotic Front;;;;;;;;;;;;x
 EIC_independent_fascist;United Imperial Alliance;;;;;;;;;;;;x
-migration_attraction_no_colonial;\nï¿½RCan't be used on Colonial States;;;;;;;;;;;;x
-migration_attraction_remove_other;\nï¿½RAny other Modifier's will be removed;;;;;;;;;;;;x
-migration_attraction_none;\nï¿½RThere are no Migration Attraction Modifiers;;;;;;;;;;;;x
+migration_attraction_no_colonial;\n§RCan't be used on Colonial States;;;;;;;;;;;;x
+migration_attraction_remove_other;\n§RAny other Modifier's will be removed;;;;;;;;;;;;x
+migration_attraction_none;\n§RThere are no Migration Attraction Modifiers;;;;;;;;;;;;x
 economic_reforms_tier1;Tier 1;;;;;;;;;;;;x
 economic_reforms_tier2;Tier 2;;;;;;;;;;;;x
 economic_reforms_tier3;Tier 3;;;;;;;;;;;;x
@@ -564,20 +565,20 @@ mixed_economy_focus;Mixed Economy;;;;;;;;;;;;;x;
 mixed_economy_focus_l;Mixed Economy;;;;;;;;;;;;;x;
 mixed_economy_focus_desc; ;;;;;;;;;;;;;x;
 take_statue;Steal Statue;;;;;;;;;;;;;x;
-take_statue_desc;Steal a statue from the nation. ï¿½RAny Statue you want to steal will require 50k to fully complete the cb. You can only take one statue from the nation and you will have a limited amount of time to make your decsion. Some statues may not be obtainable for other countries due to its modifiers (ex: Statue of Liberty).ï¿½W;;;;;;;;;;;;;x;
+take_statue_desc;Steal a statue from the nation. §RAny Statue you want to steal will require 50k to fully complete the cb. You can only take one statue from the nation and you will have a limited amount of time to make your decsion. Some statues may not be obtainable for other countries due to its modifiers (ex: Statue of Liberty).§W;;;;;;;;;;;;;x;
 take_statue_short;Steal a nations Statue for personal gain.;;;;;;;;;;;;;x;
 take_statue_setup;Steal a nations Statue for personal gain.;;;;;;;;;;;;;x;
 negotiating_statue_treaty;Negotiating Steal Statue Treaty;;;;;;;;;;;;;x;
 negotiating_statue_treaty_desc;Complete your steal statue choice before the expiration of this modifier.;;;;;;;;;;;;;x;
 negotiating_unequal_statue_treaty;Unequal Steal Statue Treaty;;;;;;;;;;;;;x;
 negotiating_unequal_statue_treaty_desc;Awaiting response of steal statue treaty from player.;;;;;;;;;;;;;x;
-eco_tier1_unlocked;ï¿½GEconomic Reform Tier 1 Unlock;;;;;;;;;;;;;x;
+eco_tier1_unlocked;§GEconomic Reform Tier 1 Unlock;;;;;;;;;;;;;x;
 eco_tier1_unlocked_desc; ;;;;;;;;;;;;;x;
-eco_tier2_unlocked;ï¿½GEconomic Reform Tier 2 Unlock;;;;;;;;;;;;;x;
+eco_tier2_unlocked;§GEconomic Reform Tier 2 Unlock;;;;;;;;;;;;;x;
 eco_tier2_unlocked_desc; ;;;;;;;;;;;;;x;
-eco_tier3_unlocked;ï¿½GEconomic Reform Tier 3 Unlock;;;;;;;;;;;;;x;
+eco_tier3_unlocked;§GEconomic Reform Tier 3 Unlock;;;;;;;;;;;;;x;
 eco_tier3_unlocked_desc; ;;;;;;;;;;;;;x;
-eco_tier4_unlocked;ï¿½GEconomic Reform Tier 4 Unlock;;;;;;;;;;;;;x;
+eco_tier4_unlocked;§GEconomic Reform Tier 4 Unlock;;;;;;;;;;;;;x;
 eco_tier4_unlocked_desc; ;;;;;;;;;;;;;x;
 military_industry1;Military Industry T1;;;;;;;;;;;;;x;
 military_industry1_l;Military Industry T1;;;;;;;;;;;;;x;
@@ -630,9 +631,9 @@ economic_industry4_desc; ;;;;;;;;;;;;;x;
 not_unlocked;Not Unlocked;;;;;;;;;;;;;x;
 not_unlocked_l;Not Unlocked;;;;;;;;;;;;;x;
 not_unlocked_desc; ;;;;;;;;;;;;;x;
-change_eco_value_on_title;ï¿½YChange Economic Reform (Hidden);;;;;;;;;;;;;x;
+change_eco_value_on_title;§YChange Economic Reform (Hidden);;;;;;;;;;;;;x;
 change_eco_value_on_desc;Show Economic Reform Decisions.;;;;;;;;;;;;;x;
-change_eco_value_off_title;ï¿½YChange Economic Reform (Showing);;;;;;;;;;;;;x;
+change_eco_value_off_title;§YChange Economic Reform (Showing);;;;;;;;;;;;;x;
 change_eco_value_off_desc;Show Economic Reform Decisions.\n\nNote: If you don't see any options, scroll down in your decisions menu to see options that are currenty unavailable to you.;;;;;;;;;;;;;x;
 switch_to_military_industry_title;Switch to Military Industry;;;;;;;;;;;;;x;
 switch_to_military_industry_desc; ;;;;;;;;;;;;;x;
@@ -658,11 +659,11 @@ tiered_up3_desc; ;;;;;;;;;;;;;x;
 not_unlocked;Not Unlocked;;;;;;;;;;;;;x;
 not_unlocked_l;Not Unlocked;;;;;;;;;;;;;x;
 not_unlocked_desc; ;;;;;;;;;;;;;x;
-peking_decision;ï¿½YThe china player can decide wether to deny the convention or accept.\nï¿½w;;;;;;;;;;;;x
-move_statue_broke;ï¿½RNot enough Funds ($50K)ï¿½W;;;;;;;;;;;;x
-move_statue_cost;ï¿½GCost to Move Statue: ï¿½R-$50Kï¿½W;;;;;;;;;;;;x
-move_statue_war;ï¿½RCannot move statue while at war or awaiting a peace dealï¿½W;;;;;;;;;;;;x
-move_statue_no_statue;ï¿½RNo statue within your Countryï¿½W;;;;;;;;;;;;x
+peking_decision;§YThe china player can decide wether to deny the convention or accept.\n§w;;;;;;;;;;;;x
+move_statue_broke;§RNot enough Funds ($50K)§W;;;;;;;;;;;;x
+move_statue_cost;§GCost to Move Statue: §R-$50K§W;;;;;;;;;;;;x
+move_statue_war;§RCannot move statue while at war or awaiting a peace deal§W;;;;;;;;;;;;x
+move_statue_no_statue;§RNo statue within your Country§W;;;;;;;;;;;;x
 the_saint_basil_cathedral_title;Steal the Saint Basil's Cathedral;;;;;;;;;;;;x
 the_brandenburg_gate_title;Steal the Brandenburg Gate;;;;;;;;;;;;x
 the_austrian_parliament_building_title;Steal the Austrian Parliament Building;;;;;;;;;;;;x
@@ -671,58 +672,58 @@ the_white_house_title;Steal the White House;;;;;;;;;;;;x
 the_big_ben_title;Steal the Big Ben;;;;;;;;;;;;x
 the_suleymaniye_mosque_title;Steal the Suleymaniye Mosque;;;;;;;;;;;;x
 the_horyu_ji_title;Steal the H?ry?-ji;;;;;;;;;;;;x
-the_colosseum_title;Steal the The Colosseum;;;;;;;;;;;;x
+vatacan_city_title;Steal the The Vatican City;;;;;;;;;;;;x
 the_royal_palace_of_madrid_title;Steal the Royal Palace of Madrid;;;;;;;;;;;;x
 the_royal_palace_of_amsterdam_title;Steal the Royal Palace of Amsterdam;;;;;;;;;;;;x
 the_church_of_saint_francis_of_assisi_title;Steal the Church of Saint Francis of Assisi;;;;;;;;;;;;x
-the_belem_tower_title;Steal the Belï¿½m Tower;;;;;;;;;;;;x
+the_belem_tower_title;Steal the Belém Tower;;;;;;;;;;;;x
 the_drottningholm_palace_title;Steal the Drottningholm Palace;;;;;;;;;;;;x
 the_masjid_i_jameh_of_isfahan_title;Steal the Masjid-i-Jameh of Isfahan;;;;;;;;;;;;x
 the_templo_mayoir_title;Steal the Templo Mayoir;;;;;;;;;;;;x
 the_ayutthaya_title;Steal the Ayutthaya;;;;;;;;;;;;x
-the_basilica_nuestra_senora_del_pillar_title;Steal the Basï¿½lica Nuestra Seï¿½ora del Pilar;;;;;;;;;;;;x
+the_basilica_nuestra_senora_del_pillar_title;Steal the Basílica Nuestra Señora del Pilar;;;;;;;;;;;;x
 the_grand_place_title;Steal the Grand-Place;;;;;;;;;;;;x
-the_basilica_menor_nuestra_senora_de_lourdes_title;Steal the Basï¿½lica Menor Nuestra Seï¿½ora de Lourdes;;;;;;;;;;;;x
-the_basilica_and_convent_of_san_francisco_title;Steal the Basï¿½lica and Convent of San Francisco;;;;;;;;;;;;x
+the_basilica_menor_nuestra_senora_de_lourdes_title;Steal the Basílica Menor Nuestra Señora de Lourdes;;;;;;;;;;;;x
+the_basilica_and_convent_of_san_francisco_title;Steal the Basílica and Convent of San Francisco;;;;;;;;;;;;x
 the_fasil_ghebbi_title;Steal the Fasil Ghebbi;;;;;;;;;;;;x
 the_palace_of_the_sultan_title;Steal the Palace of the Sultan;;;;;;;;;;;;x
 the_forbidden_city_title;Steal the Forbidden City;;;;;;;;;;;;x
 the_statue_of_liberty_title;Steal the Statue of Liberty;;;;;;;;;;;;x
-the_saint_basil_cathedral_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_brandenburg_gate_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_austrian_parliament_building_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_eiffel_tower_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_white_house_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_big_ben_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_suleymaniye_mosque_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_horyu_ji_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_colosseum_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_royal_palace_of_madrid_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_royal_palace_of_amsterdam_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_church_of_saint_francis_of_assisi_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_belem_tower_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_drottningholm_palace_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_masjid_i_jameh_of_isfahan_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_templo_mayoir_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_ayutthaya_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_basilica_nuestra_senora_del_pillar_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_grand_place_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_basilica_menor_nuestra_senora_de_lourdes_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_basilica_and_convent_of_san_francisco_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_fasil_ghebbi_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_palace_of_the_sultan_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_forbidden_city_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
-the_statue_of_liberty_desc;ï¿½ROnly one statue can be taken from a nation.ï¿½b;;;;;;;;;;;;x
+the_saint_basil_cathedral_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_brandenburg_gate_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_austrian_parliament_building_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_eiffel_tower_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_white_house_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_big_ben_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_suleymaniye_mosque_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_horyu_ji_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+vatacan_city_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_royal_palace_of_madrid_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_royal_palace_of_amsterdam_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_church_of_saint_francis_of_assisi_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_belem_tower_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_drottningholm_palace_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_masjid_i_jameh_of_isfahan_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_templo_mayoir_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_ayutthaya_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_basilica_nuestra_senora_del_pillar_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_grand_place_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_basilica_menor_nuestra_senora_de_lourdes_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_basilica_and_convent_of_san_francisco_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_fasil_ghebbi_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_palace_of_the_sultan_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_forbidden_city_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
+the_statue_of_liberty_desc;§ROnly one statue can be taken from a nation.§b;;;;;;;;;;;;x
 EVTNAME36900;$STATE$ integrated;;;;;;;;;;;;x
 EVTDESC36900;Another indian colony full integrated into our nation.;;;;;;;;;;;;x
 EVTOPTA36900;Good;;;;;;;;;;;;x
-EVTNAME16310;The Amistad Decision;La dï¿½cision Amistad;Die Amistad-Entscheidung;;El veredicto del 'Amistad';;;;;;;;;x;;;;
-EVTDESC16310;In a ruling delivered today, the Supreme Court has decided that the slaves involved in the violent rebellion aboard the Spanish schooner 'Amistad' of 1839, later apprehended near Long Island, New York, were merely, in light of the outlawing of the trans-atlantic slave trade, acting in defense of their personal liberty. The case is viewed as a landmark victory for the abolitionist movement, and public awareness over the slavery issue is rising.;"Dans une dï¿½cision rendue aujourd'hui, la Cour Suprï¿½me a dï¿½cidï¿½ que les esclaves impliquï¿½s dans la rï¿½bellion violente ï¿½ bord du ""Amistad"",goï¿½lette espagnole en 1839, ultï¿½rieurement apprï¿½hendï¿½s prï¿½s de Long Island, New York, ont simplement, ï¿½ la lumiï¿½re de l'interdiction de la trans-atlantique traite nï¿½griï¿½re, agis pour la dï¿½fense de leur libertï¿½ individuelle. L'affaire est saluï¿½e comme une victoire historique par le mouvement abolitionniste, et la sensibilisation du public sur la question de l'esclavage est en hausse. ";Der oberste Gerichtshof hat heute entschieden, dass die Sklaven, die in den brutalen Aufstand an Bord des spanischen Schoners 'Amistad' im Jahr 1839 verwickelt waren und spï¿½ter nahe Long Island, New York, verhaftet wurden, im Lichte der ï¿½chtung des transatlantischen Sklavenhandels lediglich zur Verteidigung ihrer persï¿½nlichen Freiheit gehandelt hatten. Dieser Prozess wird als Meilenstein fï¿½r die Abolitionismus-Bewegung angesehen, und das ï¿½ffentliche Bewusstsein bezï¿½glich der Sklavenfrage steigt.;;En un fallo emitido hoy, la corte suprema ha decidido que los esclavos implicados en la violenta rebeliï¿½n a bordo de la goleta espaï¿½ola 'Amistad' en 1839, posteriormente apresados en Long Island, Nueva York, de acuerdo con la prohibiciï¿½n del comercio transatlï¿½ntico de esclavos, ï¿½nicamente actuaron en defensa de su libertad personal. El caso se considera una victoria histï¿½rica del movimiento abolicionista, y estï¿½ creciendo la concienciaciï¿½n pï¿½blica del problema de la esclavitud.;;;;;;;;;x;;;;
-EVTOPTA16310;Interesting;Intï¿½ressant;Interessant;;Interesante.;;;;;;;;;x;;;;
+EVTNAME16310;The Amistad Decision;La décision Amistad;Die Amistad-Entscheidung;;El veredicto del 'Amistad';;;;;;;;;x;;;;
+EVTDESC16310;In a ruling delivered today, the Supreme Court has decided that the slaves involved in the violent rebellion aboard the Spanish schooner 'Amistad' of 1839, later apprehended near Long Island, New York, were merely, in light of the outlawing of the trans-atlantic slave trade, acting in defense of their personal liberty. The case is viewed as a landmark victory for the abolitionist movement, and public awareness over the slavery issue is rising.;"Dans une décision rendue aujourd'hui, la Cour Suprême a décidé que les esclaves impliqués dans la rébellion violente à bord du ""Amistad"",goélette espagnole en 1839, ultérieurement appréhendés près de Long Island, New York, ont simplement, à la lumière de l'interdiction de la trans-atlantique traite négrière, agis pour la défense de leur liberté individuelle. L'affaire est saluée comme une victoire historique par le mouvement abolitionniste, et la sensibilisation du public sur la question de l'esclavage est en hausse. ";Der oberste Gerichtshof hat heute entschieden, dass die Sklaven, die in den brutalen Aufstand an Bord des spanischen Schoners 'Amistad' im Jahr 1839 verwickelt waren und später nahe Long Island, New York, verhaftet wurden, im Lichte der Ächtung des transatlantischen Sklavenhandels lediglich zur Verteidigung ihrer persönlichen Freiheit gehandelt hatten. Dieser Prozess wird als Meilenstein für die Abolitionismus-Bewegung angesehen, und das öffentliche Bewusstsein bezüglich der Sklavenfrage steigt.;;En un fallo emitido hoy, la corte suprema ha decidido que los esclavos implicados en la violenta rebelión a bordo de la goleta española 'Amistad' en 1839, posteriormente apresados en Long Island, Nueva York, de acuerdo con la prohibición del comercio transatlántico de esclavos, únicamente actuaron en defensa de su libertad personal. El caso se considera una victoria histórica del movimiento abolicionista, y está creciendo la concienciación pública del problema de la esclavitud.;;;;;;;;;x;;;;
+EVTOPTA16310;Interesting;Intéressant;Interessant;;Interesante.;;;;;;;;;x;;;;
 EVTDESC16003;The Supreme Court has handed down its ruling in the case of Prigg v. Pennsylvania. Edward Prigg, a Maryland agent who forcibly removed a negro woman and her children from Pennsylvania soil without leave of the state courts, has been acquitted of wrongdoing by the highest court in the land. Justice Story, writing for the majority, holds that the federal Fugitive Slave Act of 1793 supersedes the personal liberty laws enacted by the free states, and that the rendition of escaped slaves is a matter of federal ? not state ? competence. Pennsylvania's statute, which required slaveholders to obtain a writ before reclaiming their property, is declared null. The ruling pleases Southern legislators, who have long complained of Northern obstruction. Yet the decision cuts both ways: Story's opinion also suggests that state officers cannot be compelled to enforce federal fugitive slave provisions ? a point Northern governors have been swift to notice.;;;;;;;;;;;;x
 EVTDESC16004;The Republic of Texas, having won its independence from Mexico nine years past, now petitions the Congress of the United States for admission to the Union. President Polk, elected upon a platform of continental expansion, lends the endeavor his full support. Mexico, for its part, regards annexation as an act of war. Texas is a vast territory, rich in cotton land and cattle range. Slavery has taken deep root there under successive Texian governments, and Southern legislators press eagerly for its admission as a slave state ? which would redress the balance upset by the admission of free states to the North. Northern Whigs and abolitionists cry foul, warning that annexation is nothing less than a conspiracy to extend the slaveholders' dominion. The question now before Congress is not merely whether Texas shall be admitted, but on what terms. The fate of the Missouri Compromise line, the balance of Senate power, and perhaps the Union itself hang upon the answer.;;;;;;;;;x;;;;
-abandon_finland_warning;ï¿½RThis will prevent you from receiving Finnish as accepted culture from Scandinavia Formation!!\nï¿½!;;;;;;;;;;;;x
-EVTDESC31527;Across the Italian peninsula, the fires of Il Risorgimento have grown too fierce to smother. From the fog-choked streets of Milan to the sun-baked piazzas of Rome, the cry for a unified Italy ï¿½ free of Austrian bayonets and the petty tyrannies of a dozen princelings ï¿½ rings out from every quarter. In Milan, five days of barricades and blood have driven the Austrian garrison from the city. In Venice, Daniele Manin has proclaimed anew the Republic of San Marco, its lion banner raised for the first time in half a century. King Carlo Alberto of Piedmont-Sardinia, ever a cautious man, has at last been swept forward by the tide of popular fervor, declaring war upon the Habsburg Empire and marching his armies east beneath the tricolor. Volunteers stream in from Naples, from the Papal States, from Tuscany ï¿½ students, poets, and peasants alike, armed with old muskets and older dreams. Even His Holiness the Pope, momentarily, permits his own subjects to march north against the Austrian eagle. But Field Marshal Radetzky, veteran of a hundred campaigns, is not so easily unseated. His army waits in the fortress-quadrilateral of Lombardy-Venetia, patient as stone, while the Italian coalition ï¿½ divided by pride, dynastic jealousy, and the creeping return of conservative nerve in Naples and Rome ï¿½ begins, city by city, to unravel. Whether this shall be remembered as the dawn of a nation, or merely its first, bitter rehearsal, remains to be written.;;;;;;;;;;;;x
+abandon_finland_warning;§RThis will prevent you from receiving Finnish as accepted culture from Scandinavia Formation!!\n§!;;;;;;;;;;;;x
+EVTDESC31527;Across the Italian peninsula, the fires of Il Risorgimento have grown too fierce to smother. From the fog-choked streets of Milan to the sun-baked piazzas of Rome, the cry for a unified Italy — free of Austrian bayonets and the petty tyrannies of a dozen princelings — rings out from every quarter. In Milan, five days of barricades and blood have driven the Austrian garrison from the city. In Venice, Daniele Manin has proclaimed anew the Republic of San Marco, its lion banner raised for the first time in half a century. King Carlo Alberto of Piedmont-Sardinia, ever a cautious man, has at last been swept forward by the tide of popular fervor, declaring war upon the Habsburg Empire and marching his armies east beneath the tricolor. Volunteers stream in from Naples, from the Papal States, from Tuscany — students, poets, and peasants alike, armed with old muskets and older dreams. Even His Holiness the Pope, momentarily, permits his own subjects to march north against the Austrian eagle. But Field Marshal Radetzky, veteran of a hundred campaigns, is not so easily unseated. His army waits in the fortress-quadrilateral of Lombardy-Venetia, patient as stone, while the Italian coalition — divided by pride, dynastic jealousy, and the creeping return of conservative nerve in Naples and Rome — begins, city by city, to unravel. Whether this shall be remembered as the dawn of a nation, or merely its first, bitter rehearsal, remains to be written.;;;;;;;;;;;;x
 stabilize_south_africa_title;Stabilize South Africa;;;;;;;;;;;;x
 stabilize_south_africa_desc; ;;;;;;;;;;;;x
 province_selector_expire;Province Selector;;;;;;;;;;;;x
@@ -735,21 +736,20 @@ the_white_house;White House;;;;;;;;;;;;x
 the_big_ben;Big Ben;;;;;;;;;;;;x
 the_suleymaniye_mosque;Suleymaniye Mosque;;;;;;;;;;;;x
 the_horyu_ji;H?ry?-ji;;;;;;;;;;;;x
-the_colosseum;The Colosseum;;;;;;;;;;;;x
+vatacan_city;The Vatican City;;;;;;;;;;;;x
 the_royal_palace_of_madrid;Royal Palace of Madrid;;;;;;;;;;;;x
 the_royal_palace_of_amsterdam;Royal Palace of Amsterdam;;;;;;;;;;;;x
 the_church_of_saint_francis_of_assisi;Church of Saint Francis of Assisi;;;;;;;;;;;;x
-the_belem_tower;Belï¿½m Tower;;;;;;;;;;;;x
+the_belem_tower;Belém Tower;;;;;;;;;;;;x
 the_drottningholm_palace;Drottningholm Palace;;;;;;;;;;;;x
 the_masjid_i_jameh_of_isfahan;Masjid-i-Jameh of Isfahan;;;;;;;;;;;;x
 the_templo_mayoir;Templo Mayoir;;;;;;;;;;;;x
 the_ayutthaya;Ayutthaya;;;;;;;;;;;;x
-the_basilica_nuestra_senora_del_pillar;Basï¿½lica Nuestra Seï¿½ora del Pilar;;;;;;;;;;;;x
+the_basilica_nuestra_senora_del_pillar;Basílica Nuestra Señora del Pilar;;;;;;;;;;;;x
 the_grand_place;Grand-Place;;;;;;;;;;;;x
-the_basilica_menor_nuestra_senora_de_lourdes;Basï¿½lica Menor Nuestra Seï¿½ora de Lourdes;;;;;;;;;;;;x
-the_basilica_and_convent_of_san_francisco;Basï¿½lica and Convent of San Francisco;;;;;;;;;;;;x
+the_basilica_menor_nuestra_senora_de_lourdes;Basílica Menor Nuestra Señora de Lourdes;;;;;;;;;;;;x
+the_basilica_and_convent_of_san_francisco;Basílica and Convent of San Francisco;;;;;;;;;;;;x
 the_fasil_ghebbi;Fasil Ghebbi;;;;;;;;;;;;x
 the_palace_of_the_sultan;Palace of the Sultan;;;;;;;;;;;;x
 the_forbidden_city;Forbidden City;;;;;;;;;;;;x
-the_statue_of_liberty;Statue of Liberty\nï¿½GGain North & South Immigrationï¿½!;;;;;;;;;;;;x
-PROV3266;Tsushima;;;;;;;;;;;;;x
+the_statue_of_liberty;Statue of Liberty\n§GGain North & South Immigration§!;;;;;;;;;;;;x

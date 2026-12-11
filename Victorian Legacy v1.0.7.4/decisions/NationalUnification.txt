@@ -426,6 +426,7 @@ political_decisions = {
 			prestige = 20
 			change_tag = GER
 			add_accepted_culture = ashkenazi
+			add_accepted_culture = german_swiss
 			any_country = {
 				limit = {
 					NOT = {
@@ -509,6 +510,7 @@ political_decisions = {
 			capital = 749
 			add_accepted_culture = north_italian
 			add_accepted_culture = south_italian
+			add_accepted_culture = italian_swiss
 			SAR = { all_core = { remove_core = SAR add_core = ITA } }
 			#LOM = { all_core = { remove_core = LOM add_core = ITA } }
 			#VEN = { all_core = { remove_core = VEN add_core = ITA } }

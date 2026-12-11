@@ -49,10 +49,9 @@ post_napoleonic_army_doctrine = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 1.5
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 1.2
@@ -118,10 +117,9 @@ field_fortifications = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 1.5
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 1.2
@@ -232,10 +230,9 @@ flexible_firepower = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 1.5
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 1.2
@@ -303,10 +300,9 @@ synchronized_heavy_support = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 1.5
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 1.2
@@ -392,10 +388,9 @@ trench_systems = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 4
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 4
@@ -506,10 +501,9 @@ elastic_defense_system = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 1.5
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 1.2
@@ -578,10 +572,9 @@ flexible_counterattacks = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 1.5
+		}
 		engineer = {
 			attack = 1.2
 			#defence = 0.6
@@ -658,10 +651,9 @@ low_echelon_fire_support = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 1.5
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 1.2
@@ -725,10 +717,9 @@ stormtrooper_training = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 1.5
+		}
 		engineer = {
 			attack = 1.2
 			#defence = 0.6
@@ -846,10 +837,9 @@ firepower_vs_mobility = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 1.5
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 1.2
@@ -939,10 +929,9 @@ human_wave_vs_spearhead = {
 			#attack = 0.35
 			defence = 0.7
 		}
-		#guard = {
-		#	#attack = 0.85
-		#	defence = 0.85
-		#}
+		guard = {
+			defence = 1.5
+		}
 		engineer = {
 			#attack = 0.6
 			defence = 1.2
@@ -1012,10 +1001,9 @@ flintlock_rifle_armament = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 1.5
+		}
 		engineer = {
 			attack = 1.2
 			#defence = 0.6
@@ -1023,6 +1011,16 @@ flintlock_rifle_armament = {
 		army_base = {
 			supply_consumption = 0.1
 		}
+	}
+}
+
+guard = {
+	limit = { flintlock_rifles = 1 }
+	chance = {
+		base = 100
+	}
+	effect = {
+		activate_unit = guard
 	}
 }
 
@@ -1082,10 +1080,9 @@ muzzle_loaded_rifle_armament = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 1.5
+		}
 		engineer = {
 			attack = 1.2
 			#defence = 0.6
@@ -1152,10 +1149,9 @@ breech_loaded_rifle_armament = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 1.5
+		}
 		engineer = {
 			attack = 1.2
 			#defence = 0.6
@@ -1222,10 +1218,9 @@ machine_gun_armament = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 1.5
+		}
 		engineer = {
 			attack = 1.2
 			#defence = 0.6
@@ -1332,10 +1327,9 @@ bolt_action_rifle_armament = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 4
+		}
 		engineer = {
 			attack = 4
 			#defence = 0.6
@@ -1404,10 +1398,9 @@ interwar_infantry = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 1.5
+		}
 		engineer = {
 			attack = 1.2
 			#defence = 0.6
@@ -1516,10 +1509,9 @@ rear_area_dumps = {
 			attack = 0.7
 			#defence = 0.35
 		}
-		#guard = {
-		#	attack = 0.85
-		#	#defence = 0.85
-		#}
+		guard = {
+			attack = 1.5
+		}
 		engineer = {
 			attack = 1.2
 			#defence = 0.6

@@ -40,7 +40,7 @@ political_decisions = {
                         any_owned_province = { is_core = S05 NOT = { has_province_modifier = the_big_ben } }
                         any_owned_province = { is_core = S06 NOT = { has_province_modifier = the_suleymaniye_mosque } }
                         any_owned_province = { is_core = S07 NOT = { has_province_modifier = the_horyu_ji } }
-                        any_owned_province = { is_core = S08 NOT = { has_province_modifier = the_colosseum } }
+                        any_owned_province = { is_core = S08 NOT = { has_province_modifier = vatacan_city } }
                         any_owned_province = { is_core = S09 NOT = { has_province_modifier = the_royal_palace_of_madrid } }
                         any_owned_province = { is_core = S10 NOT = { has_province_modifier = the_royal_palace_of_amsterdam } }
                         any_owned_province = { is_core = S11 NOT = { has_province_modifier = the_church_of_saint_francis_of_assisi } }
@@ -75,7 +75,7 @@ political_decisions = {
             any_country = { limit = { any_owned_province = { is_core = S05 NOT = { has_province_modifier = the_big_ben } } } any_owned = { limit = { is_core = S05 } add_province_modifier = { name = the_big_ben duration = -1 } } }
             any_country = { limit = { any_owned_province = { is_core = S06 NOT = { has_province_modifier = the_suleymaniye_mosque } } } any_owned = { limit = { is_core = S06 } add_province_modifier = { name = the_suleymaniye_mosque duration = -1 } } }
             any_country = { limit = { any_owned_province = { is_core = S07 NOT = { has_province_modifier = the_horyu_ji } } } any_owned = { limit = { is_core = S07 } add_province_modifier = { name = the_horyu_ji duration = -1 } } }
-            any_country = { limit = { any_owned_province = { is_core = S08 NOT = { has_province_modifier = the_colosseum } } } any_owned = { limit = { is_core = S08 } add_province_modifier = { name = the_colosseum duration = -1 } } }
+            any_country = { limit = { any_owned_province = { is_core = S08 NOT = { has_province_modifier = vatacan_city } } } any_owned = { limit = { is_core = S08 } add_province_modifier = { name = vatacan_city duration = -1 } } }
             any_country = { limit = { any_owned_province = { is_core = S09 NOT = { has_province_modifier = the_royal_palace_of_madrid } } } any_owned = { limit = { is_core = S09 } add_province_modifier = { name = the_royal_palace_of_madrid duration = -1 } } }
             any_country = { limit = { any_owned_province = { is_core = S10 NOT = { has_province_modifier = the_royal_palace_of_amsterdam } } } any_owned = { limit = { is_core = S10 } add_province_modifier = { name = the_royal_palace_of_amsterdam duration = -1 } } }
             any_country = { limit = { any_owned_province = { is_core = S11 NOT = { has_province_modifier = the_church_of_saint_francis_of_assisi } } } any_owned = { limit = { is_core = S11 } add_province_modifier = { name = the_church_of_saint_francis_of_assisi duration = -1 } } }
@@ -1218,7 +1218,7 @@ political_decisions = {
         }
     }
 
-    steal_the_colosseum = {
+    steal_vatacan_city = {
         potential = {
             ai = no
 			has_country_modifier = negotiating_statue_treaty
@@ -1344,16 +1344,16 @@ political_decisions = {
 						is_core = S08
 					}
                     remove_core = S08
-                    remove_province_modifier = the_colosseum
-                    clr_province_flag = the_colosseum_built
+                    remove_province_modifier = vatacan_city
+                    clr_province_flag = vatacan_city_built
 				}
                 prestige = -30
                 remove_country_modifier = negotiating_unequal_statue_treaty
             }
             capital_scope = { 
                 add_core = S08
-                set_province_flag = the_colosseum_built 
-                add_province_modifier = { name = the_colosseum duration = -1 } 
+                set_province_flag = vatacan_city_built 
+                add_province_modifier = { name = vatacan_city duration = -1 } 
             }
         }
     }

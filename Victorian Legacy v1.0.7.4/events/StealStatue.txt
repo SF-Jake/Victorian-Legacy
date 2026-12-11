@@ -1310,8 +1310,8 @@ province_event = {
                     owner = { money = 100000 }
                 }
                 add_core = S08
-                add_province_modifier = { name = the_colosseum duration = -1 } 
-                set_province_flag = the_colosseum_built
+                add_province_modifier = { name = vatacan_city duration = -1 } 
+                set_province_flag = vatacan_city_built
                 owner = { money = -100000 }
                 owner = {
                     random_owned = {
@@ -1319,8 +1319,8 @@ province_event = {
                             is_core = S08
                         }
                         remove_core = S08
-                        remove_province_modifier = the_colosseum
-                        clr_province_flag = the_colosseum_built
+                        remove_province_modifier = vatacan_city
+                        clr_province_flag = vatacan_city_built
                     }
                 }
             }

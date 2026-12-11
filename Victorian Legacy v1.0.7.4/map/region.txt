@@ -509,9 +509,11 @@ SWE_318 = { 318 317 319 320 321 } #Norrland
 
 SWE_322 = { 322 324 323 326 325 327 328 } #Svealand
 
-SWI_603 = { 603 606 611 2568 3252 } #East Switzerland
+SWI_603 = { 603 606 3252 } #East Switzerland
 
-SWI_605 = { 605 604 607 608 609} #West Switzerland
+SWI_605 = { 605 604 607 608 } #West Switzerland
+
+SWI_606 = { 611 2568 609 } #South Switzerland
 
 ENG_2228 = { 2228 2229 2231 2232 2233 2237 2238 2409 }
 
