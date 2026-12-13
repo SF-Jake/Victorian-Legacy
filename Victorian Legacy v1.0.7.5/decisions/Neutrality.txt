@@ -85,7 +85,7 @@ political_decisions = {
 		}
 		
 		effect = {
-			badboy = 25
+			badboy = 10
 			SWI = {
 				set_country_flag = neutrality_violated
 				remove_country_modifier = neutrality

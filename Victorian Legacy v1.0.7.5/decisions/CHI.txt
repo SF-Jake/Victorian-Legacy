@@ -757,4 +757,140 @@ political_decisions = {
 			}
 		}
 	}
+
+	korea_lives_research_bonus = {
+		potential = { 
+			tag = CHI
+			civilized = no
+			ai = no
+			NOT = { has_country_flag = korea_lives_research_bonus }
+			KOR = { exists = yes }
+		}
+	
+		allow = {
+			KOR = { exists = yes }
+			year = 1850
+		}
+	
+		effect = {
+			set_country_flag = korea_lives_research_bonus
+			years_of_research = 15
+		}
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	treaty_port_research_bonus = {	
+		potential = { 
+			tag = CHI
+			civilized = no
+			ai = no
+			NOT = { has_country_flag = treaty_port_research_bonus }
+			OR = {
+				1481 = { owned_by = THIS }
+				1569 = { owned_by = THIS }
+				1566 = { owned_by = THIS }
+				1538 = { owned_by = THIS }
+				1606 = { owned_by = THIS }
+				1608 = { owned_by = THIS }
+				1496 = { owned_by = THIS }
+				3249 = { owned_by = THIS }
+				CHI_2562 = { owned_by = THIS }
+			}
+		}
+	
+		allow = {
+			year = 1860
+		}
+	
+		effect = {
+			set_country_flag = treaty_port_research_bonus
+			random_owned = {
+				limit = { owner = { 1481 = { owned_by = THIS } } }
+				owner = { years_of_research = 0.5 }
+			}
+			random_owned = {
+				limit = { owner = { 1569 = { owned_by = THIS } } }
+				owner = { years_of_research = 0.5 }
+			}
+			random_owned = {
+				limit = { owner = { 1566 = { owned_by = THIS } } }
+				owner = { years_of_research = 0.5 }
+			}
+			random_owned = {
+				limit = { owner = { 1538 = { owned_by = THIS } } }
+				owner = { years_of_research = 0.5 }
+			}
+			random_owned = {
+				limit = { owner = { 1606 = { owned_by = THIS } } }
+				owner = { years_of_research = 0.5 }
+			}
+			random_owned = {
+				limit = { owner = { 1608 = { owned_by = THIS } } }
+				owner = { years_of_research = 0.5 }
+			}
+			random_owned = {
+				limit = { owner = { 1496 = { owned_by = THIS } } }
+				owner = { years_of_research = 0.5 }
+			}
+			random_owned = {
+				limit = { owner = { 3249 = { owned_by = THIS } } }
+				owner = { years_of_research = 0.5 }
+			}
+			random_owned = {
+				limit = { owner = { CHI_2562 = { owned_by = THIS } } }
+				owner = { years_of_research = 1.5 }
+			}
+		}
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	substate_research_bonus = {
+		potential = { 
+			tag = CHI
+			civilized = no
+			ai = no
+			NOT = { has_country_flag = substate_research_bonus }
+			OR = {
+				OR = {
+					YNN = { substate_of = THIS }
+					CHI_1601 = { owned_by = THIS }
+				}
+				OR = {
+					MGL = { substate_of = THIS }
+					CHI_2608 = { owned_by = THIS }
+				}
+				CHI_1553 = { owned_by = THIS }
+			}
+		}
+	
+		allow = {
+			year = 1865
+		}
+	
+		effect = {
+			set_country_flag = substate_research_bonus
+			random_owned = {
+				limit = { owner = { CHI_2562 = { owned_by = THIS } } }
+				owner = { years_of_research = 1.5 }
+			}
+			random_owned = {
+				limit = { owner = { CHI_2562 = { owned_by = THIS } } }
+				owner = { years_of_research = 1.5 }
+			}
+			random_owned = {
+				limit = { owner = { CHI_2562 = { owned_by = THIS } } }
+				owner = { years_of_research = 1.5 }
+			}
+		}
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
 }

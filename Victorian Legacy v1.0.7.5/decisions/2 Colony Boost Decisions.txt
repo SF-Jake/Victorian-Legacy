@@ -128,7 +128,7 @@ political_decisions = {
 		picture = taiwan_trade_port
 	
 		potential = { 
-			NOT = { tag = NET }
+			NOT = { is_culture_group = east_asian }
 			NOT = { has_global_flag = taiwan_trade_port_colonial_company }
 			CHI_2562 = { owned_by = THIS }
 		}

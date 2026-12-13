@@ -151,63 +151,6 @@ political_decisions = {
 		}
 	}
 	
-	cavours_diplomacyita = {
-	picture = cavours_diplomacy
-		potential = {
-			OR = {
-				tag = ITA
-				tag = RME
-			}
-			NOT = {
-				has_country_flag = cavour_has_done_his
-			}
-			owns = 465
-			owns = 466
-			owns = 472
-			FRA = {
-				exists = yes
-				is_greater_power = yes
-			}
-		}
-		allow = {
-			relation = {
-				who = FRA
-				value = 150
-			}
-			owns = 726
-			owns = 727
-			owns = 728
-		}
-		
-		effect = {
-			prestige = 20
-			badboy = -10
-			relation = {
-				who = FRA
-				value = 50
-			}
-			465 = {
-				remove_core = ITA
-				remove_core = RME
-				add_core = FRA
-				secede_province = FRA
-			}
-			466 = {
-				remove_core = ITA
-				remove_core = RME
-				add_core = FRA
-				secede_province = FRA
-			}
-			472 = {
-				remove_core = ITA
-				remove_core = RME
-				add_core = FRA
-				secede_province = FRA
-			}
-			set_country_flag = cavour_has_done_his
-		}
-	}
-	
 	award_order_of_st_francis = {
 		potential = {
 			tag = SIC
@@ -668,7 +611,6 @@ political_decisions = {
 						TUR_805 = { owned_by = THIS }
 						GRE_837 = { owned_by = THIS }
 					}
-					
 				}
 				owner = {
 					set_country_flag = form_roman_empire_ottoman
@@ -677,7 +619,6 @@ political_decisions = {
 					GRE_837 = { add_core = THIS }
 					add_accepted_culture = albanian
 					add_accepted_culture = greek
-					
 				}
 			}
 			random_owned = {

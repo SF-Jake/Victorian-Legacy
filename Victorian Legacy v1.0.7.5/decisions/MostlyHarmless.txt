@@ -5234,6 +5234,76 @@ political_decisions = {
 		}
 	}
 
+	strait_locations_modifier = {
+		potential = {
+			tag = JAN
+		}
+		
+		allow = {
+			OR = {
+	 			517 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				1875 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				1412 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				372 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				1145 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				1168 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				3250 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				860 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				859 = { NOT = { has_province_modifier = strait_province_blocker } empty = no }
+				369 = { NOT = { has_province_modifier = strait_province_blocker } empty = no is_canal_enabled = 1 }
+				1755 = { NOT = { has_province_modifier = strait_province_blocker } empty = no is_canal_enabled = 2 }
+				1723 = { NOT = { has_province_modifier = strait_province_blocker } empty = no is_canal_enabled = 3 }
+				860 = { NOT = { has_province_modifier = strait_province_blocker } empty = no is_canal_enabled = 4 }
+				859 = { NOT = { has_province_modifier = strait_province_blocker } empty = no is_canal_enabled = 5 }
+				372 = { NOT = { has_province_modifier = strait_province_blocker } empty = no is_canal_enabled = 6 }
+			}
+		}
+		
+		effect = {
+			any_country = {
+				any_owned = {
+					limit = { 
+						OR = { 
+							province_id = 517
+							province_id = 1875
+							province_id = 1412
+							province_id = 372
+							province_id = 1145
+							province_id = 1168
+							province_id = 3250
+							province_id = 860
+							province_id = 859
+						}
+						empty = no
+						NOT = { has_province_modifier = strait_province_blocker }
+					}
+					add_province_modifier = { name = strait_province_blocker duration = -1 }
+				}
+			}
+			any_country = {
+				any_owned = {
+					limit = { 
+						OR = { 
+							AND = { province_id = 369 is_canal_enabled = 1 }
+							AND = { province_id = 1755 is_canal_enabled = 2 }
+							AND = { province_id = 1723 is_canal_enabled = 3 }
+							AND = { province_id = 860 is_canal_enabled = 4 }
+							AND = { province_id = 859 is_canal_enabled = 5 }
+							AND = { province_id = 372 is_canal_enabled = 6 }
+						}
+						empty = no
+						NOT = { has_province_modifier = strait_province_blocker }
+					}
+					add_province_modifier = { name = strait_province_blocker duration = -1 }
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		
+	}
+
 #Commented out code for checking any provinces that don't have mine terrain modifier for Mine Expansion Building.
 	# check_for_provinces = {
 	# 	potential = {

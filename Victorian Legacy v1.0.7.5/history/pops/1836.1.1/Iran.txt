@@ -89,7 +89,7 @@
     bureaucrats = {
         culture = azerbaijani
         religion = placeholder
-        size = 500
+        size = 1000
     }
 
     officers = {
@@ -477,7 +477,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Gilan-Maznadaran Region (448000)
 #under the rule of Persia in 1836
@@ -488,7 +487,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Noshehr (88000/22000 POPS)
 1114 = {
@@ -501,7 +499,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 100
+        size = 200
     }
 
     officers = {
@@ -533,8 +531,8 @@
         religion = placeholder
         size = 37500
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 400
@@ -563,8 +561,8 @@
         religion = placeholder
         size = 21050
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 250
@@ -601,7 +599,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Gorgan (debug)
 1116 = {
@@ -610,7 +607,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Luristan-Ardelan Region (476000)
 #under the rule of Persia in 1836
@@ -645,8 +641,8 @@
         religion = placeholder
         size = 36270
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = mashriqi
         religion = placeholder
         size = 25
@@ -705,8 +701,8 @@
         religion = placeholder
         size = 14235
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 1820
@@ -715,7 +711,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 195
+        size = 390
     }
 
     officers = {
@@ -911,7 +907,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 325
+        size = 650
     }
 
     officers = {
@@ -979,8 +975,8 @@
         religion = placeholder
         size = 1475
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 700
@@ -1009,8 +1005,8 @@
         religion = placeholder
         size = 27925
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 1100
@@ -1071,8 +1067,8 @@
         religion = placeholder
         size = 20950
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 1625
@@ -1165,7 +1161,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Qom (debug)
 1125 = {
@@ -1174,16 +1169,14 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Semnan (debugged)
 1126 = {
-	aristocrats = {
+    aristocrats = {
         culture = polar_bears
         religion = placeholder
         size = 1
     }
-
 }
 #Isfahan Region (700000)
 #under the rule of Persia in 1836
@@ -1198,7 +1191,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 175
+        size = 350
     }
 
     officers = {
@@ -1260,8 +1253,8 @@
         religion = placeholder
         size = 2925
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 250
@@ -1293,14 +1286,15 @@
 }
 #Arak (debugged)
 1128 = {
-	aristocrats = {
-		culture = polar_bears
-		religion = placeholder
-		size = 1
-	}
-	farmers = {
+    aristocrats = {
         culture = polar_bears
-		religion = placeholder
+        religion = placeholder
+        size = 1
+    }
+
+    farmers = {
+        culture = polar_bears
+        religion = placeholder
         size = 1
     }
 }
@@ -1335,8 +1329,8 @@
         religion = placeholder
         size = 24775
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 700
@@ -1389,8 +1383,8 @@
         religion = placeholder
         size = 490
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 250
@@ -1437,7 +1431,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Abadan (44000/11000 POPS)
 1132 = {
@@ -1480,7 +1473,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 65
+        size = 130
     }
 
     officers = {
@@ -1524,8 +1517,8 @@
         religion = placeholder
         size = 245
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 1170
@@ -1554,8 +1547,8 @@
         religion = placeholder
         size = 59280
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = mashriqi
         religion = placeholder
         size = 200
@@ -1600,7 +1593,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Fars Region (468000)
 #under the rule of Persia in 1836
@@ -1635,7 +1627,8 @@
         religion = placeholder
         size = 21850
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 600
@@ -1694,7 +1687,8 @@
         religion = placeholder
         size = 2750
     }
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 650
@@ -1753,8 +1747,8 @@
         religion = placeholder
         size = 6400
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 1550
@@ -1763,7 +1757,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 150
+        size = 300
     }
 
     officers = {
@@ -1815,7 +1809,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Yasuj (144000/36000 POPS)
 1137 = {
@@ -1848,8 +1841,8 @@
         religion = placeholder
         size = 64300
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 300
@@ -1878,8 +1871,8 @@
         religion = placeholder
         size = 14550
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 100
@@ -1916,7 +1909,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Sirjan (16000/4000 POPS)
 1139 = {
@@ -1925,7 +1917,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Kerman Region (332000)
 #under the rule of Persia in 1836
@@ -1940,7 +1931,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 100
+        size = 200
     }
 
     officers = {
@@ -1980,16 +1971,14 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Bandar Abbas (debug)
 1142 = {
-	aristocrats = {
+    aristocrats = {
         culture = polar_bears
         religion = placeholder
         size = 1
     }
-	
 }
 #Bam (debug)
 1143 = {
@@ -1998,7 +1987,6 @@
         religion = placeholder
         size = 1
     }
-	
 }
 #Sistan Region (260000)
 #under the rule of Persia in 1836
@@ -2013,7 +2001,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 50
+        size = 100
     }
 
     officers = {
@@ -2199,8 +2187,8 @@
         religion = placeholder
         size = 16400
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 550
@@ -2273,7 +2261,7 @@
     bureaucrats = {
         culture = aryan
         religion = placeholder
-        size = 390
+        size = 780
     }
 
     officers = {
@@ -2479,8 +2467,8 @@
         religion = placeholder
         size = 8200
     }
-	
-	aristocrats = {
+
+    aristocrats = {
         culture = aryan
         religion = placeholder
         size = 260

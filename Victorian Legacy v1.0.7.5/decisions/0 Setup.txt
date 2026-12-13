@@ -310,6 +310,9 @@ political_decisions = {
 			1852 = { add_province_modifier = { name = the_fasil_ghebbi duration = -1 } add_core = S21 }
 			1948 = { add_province_modifier = { name = the_palace_of_the_sultan duration = -1 } add_core = S22 }
 			1616 = { add_province_modifier = { name = the_forbidden_city duration = -1 } add_core = S23 }
+			enable_canal = 4
+			enable_canal = 5
+			enable_canal = 6
 			enable_canal = 7
 			enable_canal = 8
 			enable_canal = 9
@@ -321,6 +324,18 @@ political_decisions = {
 			enable_canal = 15
 			enable_canal = 16
 			enable_canal = 17
+			enable_canal = 18
+			enable_canal = 19
+			517 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			1875 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			1412 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			372 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			1145 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			1145 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			1168 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			3250 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			860 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
+			859 = { add_province_modifier = { name = strait_province_blocker duration = -1 } }
 		}
 	}
 }
