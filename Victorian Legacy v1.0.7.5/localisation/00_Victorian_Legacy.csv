@@ -646,19 +646,19 @@ switch_to_economic_industry_desc; ;;;;;;;;;;;;;x;
 eco_tier1;Unlocked Stock Exchange;;;;;;;;;;;;;x;
 eco_tier2;Unlocked Business Banks;;;;;;;;;;;;;x;
 eco_tier3;Unlocked Investment Banks;;;;;;;;;;;;;x;
-eco_tier4;Unlocked Mutual Funds;;;;;;;;;;;;;x;
-tiered_up1;Tiered Up;;;;;;;;;;;;;x;
+eco_tier4;Unlocked Bank Inspection Board;;;;;;;;;;;;;x;
+tiered_up1;Tiered Up/Not Unlocked;;;;;;;;;;;;;x;
 tiered_up1_l;Tiered Up;;;;;;;;;;;;;x;
-tiered_up1_desc; ;;;;;;;;;;;;;x;
+tiered_up1_desc;Requires Stock Exchange Tech (Commerce);;;;;;;;;;;;;x;
 tiered_up2;Tiered Up/Not Unlocked;;;;;;;;;;;;;x;
 tiered_up2_l;Tiered Up/Not Unlocked;;;;;;;;;;;;;x;
-tiered_up2_desc; ;;;;;;;;;;;;;x;
+tiered_up2_desc;Requires Business Banks Tech (Commerce);;;;;;;;;;;;;x;
 tiered_up3;Tiered Up/Not Unlocked;;;;;;;;;;;;;x;
 tiered_up3_l;Tiered Up/Not Unlocked;;;;;;;;;;;;;x;
-tiered_up3_desc; ;;;;;;;;;;;;;x;
+tiered_up3_desc;Requires Investment Banks Tech (Commerce);;;;;;;;;;;;;x;
 not_unlocked;Not Unlocked;;;;;;;;;;;;;x;
 not_unlocked_l;Not Unlocked;;;;;;;;;;;;;x;
-not_unlocked_desc; ;;;;;;;;;;;;;x;
+not_unlocked_desc;Requires Bank Inspection Board Tech (Commerce);;;;;;;;;;;;;x;
 peking_decision;§YThe china player can decide wether to deny the convention or accept.\n§w;;;;;;;;;;;;x
 move_statue_broke;§RNot enough Funds ($50K)§W;;;;;;;;;;;;x
 move_statue_cost;§GCost to Move Statue: §R-$50K§W;;;;;;;;;;;;x

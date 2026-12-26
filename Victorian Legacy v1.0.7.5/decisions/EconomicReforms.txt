@@ -16,7 +16,7 @@ political_decisions = {
 		}
 		
 		allow = {
-			NOT = {	has_country_modifier = national_confusion }
+			NOT = {	has_country_modifier = economic_confusion }
 			war = no
 			NOT = { num_of_revolts = 1 }
 		}
@@ -69,7 +69,7 @@ political_decisions = {
 		
 		allow = {
 			war = no
-			NOT = { has_country_modifier = national_confusion_eco }
+			NOT = { has_country_modifier = economic_confusion }
 			NOT = { num_of_revolts = 1 }
             NOT = { 
                 economic_reforms_tier1 = military_industry1
@@ -82,7 +82,7 @@ political_decisions = {
 		effect = {
 			clr_country_flag = EconomicReforms
 			add_country_modifier = {
-				name = national_confusion_eco
+				name = economic_confusion
 				duration = 1825
 			}
             random_owned = {
@@ -143,7 +143,7 @@ political_decisions = {
 		
 		allow = {
 			war = no
-			NOT = { has_country_modifier = national_confusion_eco }
+			NOT = { has_country_modifier = economic_confusion }
 			NOT = { num_of_revolts = 1 }
             NOT = { 
                 economic_reforms_tier1 = military_logistics1
@@ -156,7 +156,7 @@ political_decisions = {
 		effect = {
 			clr_country_flag = EconomicReforms
 			add_country_modifier = {
-				name = national_confusion_eco
+				name = economic_confusion
 				duration = 1825
 			}
             random_owned = {
@@ -217,7 +217,7 @@ political_decisions = {
 		
 		allow = {
 			war = no
-			NOT = { has_country_modifier = national_confusion_eco }
+			NOT = { has_country_modifier = economic_confusion }
 			NOT = { num_of_revolts = 1 }
             NOT = { 
                 economic_reforms_tier1 = economic_logistics1
@@ -230,7 +230,7 @@ political_decisions = {
 		effect = {
 			clr_country_flag = EconomicReforms
 			add_country_modifier = {
-				name = national_confusion_eco
+				name = economic_confusion
 				duration = 1825
 			}
             random_owned = {
@@ -291,7 +291,7 @@ political_decisions = {
 		
 		allow = {
 			war = no
-			NOT = { has_country_modifier = national_confusion_eco }
+			NOT = { has_country_modifier = economic_confusion }
 			NOT = { num_of_revolts = 1 }
             NOT = { 
                 economic_reforms_tier1 = economic_industry1
@@ -304,7 +304,7 @@ political_decisions = {
 		effect = {
 			clr_country_flag = EconomicReforms
 			add_country_modifier = {
-				name = national_confusion_eco
+				name = economic_confusion
 				duration = 1825
 			}
             random_owned = {

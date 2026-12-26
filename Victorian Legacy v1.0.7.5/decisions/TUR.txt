@@ -276,24 +276,6 @@ political_decisions = {
 		}
 	}
 
-	dalmatia_core = {
-		potential = {
-			tag = TUR
-			year = 1870
-			NOT = { has_country_flag = dalmatia_core }
-		}
-
-		allow = {
-			revolution_n_counterrevolution = 1
-		}
-
-		effect = {
-			set_country_flag = dalmatia_core
-			AUS_771 = { add_core = THIS }
-			AUS_768 = { add_core = THIS }
-		}
-	}
-
 	embrace_ottomanism = {
 		picture = embrace_ottomanism
 		potential = {

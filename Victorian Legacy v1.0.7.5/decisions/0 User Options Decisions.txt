@@ -22,6 +22,9 @@ political_decisions = {
 		}
 		effect = {
 			clr_country_flag = show_options_Y
+			clr_country_flag = nv_change
+			clr_country_flag = EconomicReforms
+			clr_country_flag = tech_school_change
 		}
 	}
 }
